@@ -1,0 +1,66 @@
+name: Publish episode
+# Button "Run workflow": publishes the newest draft (or the date you write), then builds the website.
+# A push that changes episodes, the app or the website tools only builds the website again. Drafts stay drafts.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Date (YYYY-MM-DD), "latest" = newest draft, "none" = only build the website'
+        default: latest
+  push:
+    branches: [main, master]
+    paths: ["episodes/**", "app/**", "tools/site.py", "tools/build.py", ".github/workflows/publish.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wbn
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      PYTHONUTF8: "1"
+      WBN_MAX_EPISODES: ${{ vars.WBN_MAX_EPISODES }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Build the website
+        env:
+          DATE: ${{ inputs.date }}
+        run: |
+          if [ -z "$DATE" ] || [ "$DATE" = "none" ]; then
+            python tools/site.py
+          else
+            python tools/site.py --publish "$DATE"
+          fi
+
+      - name: Save the new status
+        run: |
+          if ! git diff --quiet -- episodes; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Publish episode"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,125 @@
+name: Daily episode
+# Every morning: news -> script (Claude API) -> voice -> audio in a release -> draft on the website -> issue (email)
+on:
+  schedule:
+    - cron: "17 5 * * *"      # 05:17 UTC. GitHub can start a little late.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wbn
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      PYTHONUTF8: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Is there an episode for today?
+        id: day
+        run: |
+          D=$(date -u +%F)
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          echo "WBN_DATE=$D" >> "$GITHUB_ENV"
+          if [ -f "episodes/$D/episode.json" ]; then
+            echo "new=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::The episode of $D exists already. Nothing to do."
+          else
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Collect the news
+        if: steps.day.outputs.new == 'true'
+        run: python tools/news.py
+
+      - name: Write the episode
+        if: steps.day.outputs.new == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WBN_MODEL: ${{ vars.WBN_MODEL }}
+          WBN_AUTO_PUBLISH: ${{ vars.WBN_AUTO_PUBLISH }}
+        run: python tools/write_episode.py
+
+      - name: Voice model (saved between days)
+        if: steps.day.outputs.new == 'true'
+        uses: actions/cache@v6
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Install the voice tools
+        if: steps.day.outputs.new == 'true'
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -q; sudo apt-get install -y -q ffmpeg; }
+          pip install -q kokoro-onnx soundfile numpy
+          mkdir -p models
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -s "models/$f" ] || curl -fL --retry 3 -o "models/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+          done
+
+      - name: Make the voice
+        if: steps.day.outputs.new == 'true'
+        run: python tools/tts.py "episodes/$WBN_DATE"
+
+      - name: Save the audio and the episode
+        if: steps.day.outputs.new == 'true'
+        run: |
+          gh release view "ep-$WBN_DATE" >/dev/null 2>&1 || gh release create "ep-$WBN_DATE" --title "Audio $WBN_DATE" --notes "Audio of the episode of $WBN_DATE"
+          gh release upload "ep-$WBN_DATE" "episodes/$WBN_DATE/narration.mp3" --clobber
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "episodes/$WBN_DATE"
+          git commit -m "Episode $WBN_DATE"
+          git pull --rebase
+          git push
+
+      - name: Build the website
+        if: steps.day.outputs.new == 'true'
+        env:
+          WBN_MAX_EPISODES: ${{ vars.WBN_MAX_EPISODES }}
+        run: python tools/site.py
+      - if: steps.day.outputs.new == 'true'
+        uses: actions/configure-pages@v6
+      - if: steps.day.outputs.new == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        if: steps.day.outputs.new == 'true'
+        uses: actions/deploy-pages@v5
+
+      - name: Tell the owner (issue = email)
+        if: steps.day.outputs.new == 'true'
+        env:
+          SITE: ${{ steps.deploy.outputs.page_url }}
+          OWNER: ${{ github.repository_owner }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          if grep -q '"status": "draft"' "episodes/$WBN_DATE/episode.json"; then
+            TITLE="New draft: $WBN_DATE"
+            { echo "@$OWNER The new episode is ready. **[Listen to the draft](${SITE%/}/drafts/$WBN_DATE.html)**"; echo
+              echo "Is it good? Open **[Publish episode]($REPO_URL/actions/workflows/publish.yml)** and click **Run workflow**."; echo; } > issue.md
+          else
+            TITLE="Published: $WBN_DATE"
+            { echo "@$OWNER The new episode is on the website: **[open it](${SITE%/}/episodes/$WBN_DATE.html)**"; echo; } > issue.md
+          fi
+          cat "episodes/$WBN_DATE/review.md" >> issue.md
+          gh issue create --title "$TITLE" --body-file issue.md

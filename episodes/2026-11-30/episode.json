@@ -1,0 +1,301 @@
+{
+ "date": "2026-11-30",
+ "dateLabel": "Monday 30 November 2026",
+ "title": "World Breaking News – 30 November",
+ "storeKey": "wbn1130",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "spain",
+   "n": "News 1",
+   "t": "Spain votes"
+  },
+  {
+   "id": "oil",
+   "n": "News 2",
+   "t": "OPEC+ puts off its decision"
+  },
+  {
+   "id": "space",
+   "n": "News 3",
+   "t": "Pakistan's first astronaut"
+  },
+  {
+   "id": "sport",
+   "n": "News 4",
+   "t": "Arsenal 2–2 Man City"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to put off"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "election",
+   "type": "noun",
+   "definition": "a time when people vote to choose their leaders",
+   "french": "élection",
+   "example": "Spain had a general election on Sunday.",
+   "match": "\\belections?\\b"
+  },
+  {
+   "word": "seat",
+   "type": "noun",
+   "definition": "a place in parliament for one elected member",
+   "french": "siège",
+   "example": "The Spanish parliament has 350 seats.",
+   "match": "\\bseats?\\b"
+  },
+  {
+   "word": "majority",
+   "type": "noun",
+   "definition": "more than half of a group",
+   "french": "majorité",
+   "example": "The PP and Vox have a majority together.",
+   "match": "\\bmajority\\b"
+  },
+  {
+   "word": "turnout",
+   "type": "noun",
+   "definition": "the percentage of people who vote",
+   "french": "taux de participation",
+   "example": "The turnout was about 79.5 percent.",
+   "match": "\\bturnout\\b"
+  },
+  {
+   "word": "to accept defeat",
+   "type": "verb",
+   "definition": "to say that you lost",
+   "french": "reconnaître sa défaite",
+   "example": "Pedro Sánchez accepted his defeat last night.",
+   "match": "\\baccepted his defeat\\b"
+  },
+  {
+   "word": "quota",
+   "type": "noun",
+   "definition": "a fixed limit or amount",
+   "french": "quota",
+   "example": "Each OPEC+ country has an oil quota.",
+   "match": "\\bquotas?\\b"
+  },
+  {
+   "word": "capacity",
+   "type": "noun",
+   "definition": "the maximum amount that something can produce",
+   "french": "capacité",
+   "example": "Iraq says its capacity is higher.",
+   "match": "\\bcapacity\\b"
+  },
+  {
+   "word": "barrel",
+   "type": "noun",
+   "definition": "a unit for oil (about 159 litres)",
+   "french": "baril",
+   "example": "Oil costs about 95 dollars a barrel.",
+   "match": "\\bbarrels?\\b"
+  },
+  {
+   "word": "to put off",
+   "type": "phrasal verb",
+   "definition": "to decide to do something later",
+   "french": "reporter, remettre à plus tard",
+   "example": "They put off the decision until June.",
+   "match": "\\bput (?:it )?off\\b"
+  },
+  {
+   "word": "to disagree",
+   "type": "verb",
+   "definition": "to have a different opinion",
+   "french": "ne pas être d’accord",
+   "example": "Iraq disagrees with the experts.",
+   "match": "\\bdisagree[sd]?\\b"
+  },
+  {
+   "word": "astronaut",
+   "type": "noun",
+   "definition": "a person who travels into space",
+   "french": "astronaute",
+   "example": "Mr Ali is Pakistan’s first astronaut.",
+   "match": "\\bastronauts?\\b"
+  },
+  {
+   "word": "space station",
+   "type": "noun",
+   "definition": "a large spacecraft where people live and work",
+   "french": "station spatiale",
+   "example": "Tiangong is China’s space station.",
+   "match": "\\bspace station\\b"
+  },
+  {
+   "word": "to land",
+   "type": "verb",
+   "definition": "to come down to the ground from the air or space",
+   "french": "atterrir",
+   "example": "The capsule landed in Inner Mongolia.",
+   "match": "\\b(?:land|landed|landing)\\b"
+  },
+  {
+   "word": "equaliser",
+   "type": "noun",
+   "definition": "a goal that makes the score equal again",
+   "french": "but égalisateur",
+   "example": "Timber scored the second equaliser.",
+   "match": "\\bequalisers?\\b"
+  },
+  {
+   "word": "draw",
+   "type": "noun",
+   "definition": "a result where both teams have the same score",
+   "french": "match nul",
+   "example": "The match ended in a 2–2 draw.",
+   "match": "\\bdraw\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "spain",
+   "category": "Politics · Spain",
+   "headline": "The right wins a majority",
+   "figure": "184",
+   "figureLabel": "seats for PP + Vox (majority: 176)",
+   "summary": "Spain voted in a snap general election on Sunday. The conservative PP won 132 seats and the far-right Vox won 52. Turnout was about 79.5%, the highest since 1982, and Alberto Núñez Feijóo will probably become prime minister."
+  },
+  {
+   "section": "oil",
+   "category": "Economy · Oil",
+   "headline": "OPEC+ puts off its decision",
+   "figure": "June 2027",
+   "figureLabel": "new date for the 2027 oil quotas",
+   "summary": "OPEC+ ministers met online on Sunday but did not agree. Iraq says experts put its capacity too low, at about 4.9 million barrels a day. Current quotas stay the same until March."
+  },
+  {
+   "section": "space",
+   "category": "Science · Space",
+   "headline": "Pakistan's first astronaut is back",
+   "figure": "≈ 5 days",
+   "figureLabel": "on China’s Tiangong space station",
+   "summary": "Muhammad Zeeshan Ali, the first foreign astronaut to visit Tiangong, landed in Inner Mongolia early on Monday. He came back with two Chinese astronauts."
+  },
+  {
+   "section": "sport",
+   "category": "Sport · Football",
+   "headline": "Arsenal 2 – 2 Manchester City",
+   "figure": "+6 pts",
+   "figureLabel": "Arsenal ahead at the top of the table",
+   "summary": "Manchester City were ahead twice at the Emirates Stadium, but Arsenal scored two equalisers. Jurriën Timber scored the second one in the 83rd minute."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "How many seats do the PP and Vox have together?",
+   "options": [
+    "132",
+    "176",
+    "184"
+   ],
+   "answer": 2,
+   "explanation": "132 seats for the PP + 52 for Vox = 184."
+  },
+  {
+   "question": "The turnout in this election was the lowest since 1982.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False: it was the highest turnout since 1982 (about 79.5%)."
+  },
+  {
+   "question": "Which country disagrees with its oil capacity number?",
+   "options": [
+    "Saudi Arabia",
+    "Iraq",
+    "Algeria"
+   ],
+   "answer": 1,
+   "explanation": "Iraq says 4.9 million barrels a day is too low."
+  },
+  {
+   "question": "Muhammad Zeeshan Ali is the first foreign astronaut to visit Tiangong.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "True: before him, only Chinese astronauts went there."
+  },
+  {
+   "question": "What was the final score of Arsenal against Manchester City?",
+   "options": [
+    "1 – 1",
+    "2 – 1",
+    "2 – 2"
+   ],
+   "answer": 2,
+   "explanation": "2 – 2: Arsenal scored two equalisers."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "The Spanish parliament has 350 ",
+   "answer": "seats",
+   "after": "."
+  },
+  {
+   "before": "To control the parliament, you need a ",
+   "answer": "majority",
+   "after": ": more than half of the seats."
+  },
+  {
+   "before": "The ",
+   "answer": "turnout",
+   "after": " was very high: almost 80 percent of people voted."
+  },
+  {
+   "before": "Each oil-producing country has a ",
+   "answer": "quota",
+   "after": ", a limit on how much oil it can produce."
+  },
+  {
+   "before": "OPEC+ did not agree, so it ",
+   "answer": "put off",
+   "after": " the decision until June 2027."
+  },
+  {
+   "before": "Tiangong is China’s ",
+   "answer": "space station",
+   "after": ". Astronauts live and work there."
+  },
+  {
+   "before": "The capsule ",
+   "answer": "landed",
+   "after": " in Inner Mongolia early on Monday morning."
+  },
+  {
+   "before": "Arsenal and Manchester City finished the match with a 2–2 ",
+   "answer": "draw",
+   "after": "."
+  }
+ ],
+ "wordBank": [
+  "turnout",
+  "seats",
+  "put off",
+  "quota",
+  "landed",
+  "draw",
+  "majority",
+  "space station"
+ ]
+}

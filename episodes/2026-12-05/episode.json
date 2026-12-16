@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-05",
+ "dateLabel": "Saturday 5 December 2026",
+ "title": "World Breaking News – 5 December",
+ "storeKey": "wbn1205",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "eu",
+   "n": "News 1",
+   "t": "EU cuts visas for Russian tourists"
+  },
+  {
+   "id": "oecd",
+   "n": "News 2",
+   "t": "OECD: a better growth forecast"
+  },
+  {
+   "id": "maya",
+   "n": "News 3",
+   "t": "Royal Maya tombs in Guatemala"
+  },
+  {
+   "id": "sport",
+   "n": "News 4",
+   "t": "Beach soccer: Senegal v Morocco"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to wear thin"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "visa",
+   "type": "noun",
+   "definition": "an official document that gives you permission to enter a country",
+   "french": "visa",
+   "example": "Many Russians need a visa to visit Europe.",
+   "match": "\\bvisas?\\b"
+  },
+  {
+   "word": "to reduce",
+   "type": "verb",
+   "definition": "to make something smaller",
+   "french": "réduire",
+   "example": "The ministers agreed to reduce the number of visas.",
+   "match": "\\breduce\\b"
+  },
+  {
+   "word": "member state",
+   "type": "noun",
+   "definition": "a country that is part of a group like the European Union",
+   "french": "État membre",
+   "example": "Each member state will decide how to apply it.",
+   "match": "\\bmember states?\\b"
+  },
+  {
+   "word": "forecast",
+   "type": "noun",
+   "definition": "what experts think will happen in the future",
+   "french": "prévision",
+   "example": "The OECD has a better forecast for growth.",
+   "match": "\\bforecasts?\\b"
+  },
+  {
+   "word": "growth",
+   "type": "noun",
+   "definition": "when the economy becomes bigger",
+   "french": "croissance",
+   "example": "The OECD expects growth of 3.2% this year.",
+   "match": "\\bgrowth\\b"
+  },
+  {
+   "word": "investment",
+   "type": "noun",
+   "definition": "putting money into something to get more money later",
+   "french": "investissement",
+   "example": "Investment in AI helped the economy.",
+   "match": "\\binvestment\\b"
+  },
+  {
+   "word": "inflation",
+   "type": "noun",
+   "definition": "when prices go up, so your money buys less",
+   "french": "inflation",
+   "example": "Inflation is rising in many countries.",
+   "match": "\\binflation\\b"
+  },
+  {
+   "word": "to wear thin",
+   "type": "idiom",
+   "definition": "to become weaker, so that soon it is not enough",
+   "french": "s’épuiser, s’amenuiser",
+   "example": "The buffers are wearing thin.",
+   "match": "\\b(?:wear|wearing) thin\\b"
+  },
+  {
+   "word": "archaeologist",
+   "type": "noun",
+   "definition": "a scientist who studies the past through old objects and buildings",
+   "french": "archéologue",
+   "example": "Archaeologists found two royal tombs.",
+   "match": "\\barchaeologists?\\b"
+  },
+  {
+   "word": "tomb",
+   "type": "noun",
+   "definition": "a place where a dead person, often important, is buried",
+   "french": "tombe, tombeau",
+   "example": "The tombs are under an old palace.",
+   "match": "\\btombs?\\b"
+  },
+  {
+   "word": "ancient",
+   "type": "adjective",
+   "definition": "very, very old; from a long time ago",
+   "french": "ancien, antique",
+   "example": "The tombs are from the ancient Maya world.",
+   "match": "\\bancient\\b"
+  },
+  {
+   "word": "to discover",
+   "type": "verb",
+   "definition": "to find something for the first time",
+   "french": "découvrir",
+   "example": "Archaeologists discovered two royal tombs.",
+   "match": "\\b(?:discover|discovered|discovery)\\b"
+  },
+  {
+   "word": "semi-final",
+   "type": "noun",
+   "definition": "one of the two matches just before the final",
+   "french": "demi-finale",
+   "example": "Senegal won the second semi-final.",
+   "match": "\\bsemi-finals?\\b"
+  },
+  {
+   "word": "defending champion",
+   "type": "noun",
+   "definition": "the team that won the last competition",
+   "french": "tenant du titre",
+   "example": "Senegal are the defending champions.",
+   "match": "\\bdefending champions?\\b"
+  },
+  {
+   "word": "to qualify",
+   "type": "verb",
+   "definition": "to win a place in a competition",
+   "french": "se qualifier",
+   "example": "The two finalists qualify for the World Cup.",
+   "match": "\\bqualify\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "eu",
+   "category": "Politics · Europe",
+   "headline": "EU cuts visas for Russian tourists",
+   "figure": "450,000",
+   "figureLabel": "tourist visas for Russians this year – “too high”",
+   "summary": "EU interior ministers agreed on Thursday to reduce tourist visas for Russians “to the minimum”, because of the war in Ukraine and attacks in Europe blamed on Russia. The agreement is not a law: each member state decides how to apply it."
+  },
+  {
+   "section": "oecd",
+   "category": "Economy · World",
+   "headline": "OECD: a better growth forecast",
+   "figure": "3.2%",
+   "figureLabel": "world growth forecast for 2026 (before: 2.9%)",
+   "summary": "The OECD says investment in AI helped the world economy hold up despite higher energy prices. But inflation is rising and the “buffers are wearing thin”."
+  },
+  {
+   "section": "maya",
+   "category": "Science · History",
+   "headline": "Royal Maya tombs found in Guatemala",
+   "figure": "1,500+",
+   "figureLabel": "years old – never found by thieves",
+   "summary": "Archaeologists found two intact royal tombs under a palace at La Honradez. Inside: a jade pendant of the rain god Chaak, 13 pots and a very old comal, a clue to contacts with Teotihuacan."
+  },
+  {
+   "section": "sport",
+   "category": "Sport · Africa",
+   "headline": "Beach soccer: Senegal v Morocco",
+   "figure": "4 – 1",
+   "figureLabel": "Senegal beat Angola in the semi-final",
+   "summary": "Defending champions Senegal will play Morocco in the final in Saly on Sunday. Both finalists qualify for the 2027 FIFA Beach Soccer World Cup."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "How many tourist visas did Russians get from the EU this year?",
+   "options": [
+    "45,000",
+    "450,000",
+    "4.5 million"
+   ],
+   "answer": 1,
+   "explanation": "About 450,000 – the European Commissioner said this number is too high."
+  },
+  {
+   "question": "The EU agreement gives an exact number of visas for each country.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False: it is not a law and has no exact number. Each member state decides."
+  },
+  {
+   "question": "What is the OECD’s new growth forecast for the world in 2026?",
+   "options": [
+    "2.9%",
+    "3.2%",
+    "3.4%"
+   ],
+   "answer": 1,
+   "explanation": "3.2% – better than its September forecast of 2.9%."
+  },
+  {
+   "question": "In which country did archaeologists find the royal Maya tombs?",
+   "options": [
+    "Mexico",
+    "Belize",
+    "Guatemala"
+   ],
+   "answer": 2,
+   "explanation": "Guatemala, at La Honradez, near the border with Belize."
+  },
+  {
+   "question": "Who will Senegal play in the beach soccer final?",
+   "options": [
+    "Angola",
+    "Morocco",
+    "Mozambique"
+   ],
+   "answer": 1,
+   "explanation": "Morocco – they beat Mozambique in the other semi-final."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "Many Russians need a ",
+   "answer": "visa",
+   "after": " to travel to Europe."
+  },
+  {
+   "before": "The EU wants to ",
+   "answer": "reduce",
+   "after": " the number of tourist visas to the minimum."
+  },
+  {
+   "before": "The OECD’s new ",
+   "answer": "forecast",
+   "after": " for world growth is 3.2%."
+  },
+  {
+   "before": "When ",
+   "answer": "inflation",
+   "after": " rises, your money buys less."
+  },
+  {
+   "before": "A team of ",
+   "answer": "archaeologists",
+   "after": " found two royal Maya tombs."
+  },
+  {
+   "before": "The ",
+   "answer": "tombs",
+   "after": " were under an old palace for more than 1,500 years."
+  },
+  {
+   "before": "Senegal and Morocco have ",
+   "answer": "qualified",
+   "after": " for the 2027 World Cup."
+  },
+  {
+   "before": "The ",
+   "answer": "final",
+   "after": " is on Sunday, the sixth of December, in Saly."
+  }
+ ],
+ "wordBank": [
+  "reduce",
+  "tombs",
+  "final",
+  "visa",
+  "inflation",
+  "qualified",
+  "forecast",
+  "archaeologists"
+ ]
+}

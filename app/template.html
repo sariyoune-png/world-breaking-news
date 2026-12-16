@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, friendly news studio for English learners (A2–B1).
+   IDEA: a TV news bulletin – on-air red band, chapter rundown, live subtitle line.
+   PICTURE: the player itself – big subtitle of the sentence being read, timeline with chapter marks.
+   COLOUR and TYPE: broadcast red #c8102e dominant, ink #111, white; accent teal #00897b for "correct". Archivo 800 + Inter.
+   LAYOUT: red on-air band (player) full width, sticky tab row, one view at a time below, max 1100px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#141414,#ececee);--mute:light-dark(#5d5f66,#a3a5ad);--line:light-dark(#e4e4e8,#2c2c31);--soft:light-dark(#f5f5f7,#1b1b1f);--red:#c8102e;--red2:light-dark(#9e0b23,#7a0a1c);--ok:#00897b;--bad:#d93025;--hl:light-dark(#fff1c2,#4a3d10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.air{background:var(--red);color:#fff;padding:22px 0 26px;background-image:linear-gradient(180deg,var(--red),var(--red2))}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:Archivo,Inter,system-ui,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.01em}
+.dot{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+.playing .dot{animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,255,255,0)}}
+.meta{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.sub{margin:26px 0 20px;min-height:7.4em;display:flex;flex-direction:column;justify-content:flex-end}
+.sub small{font-size:13px;opacity:.8;font-weight:600;margin-bottom:6px}
+.sub p{margin:0;font-family:Archivo,Inter,system-ui,sans-serif;font-weight:700;font-size:clamp(22px,3.6vw,38px);line-height:1.18;text-wrap:balance}
+.sub .kw{background:rgba(255,255,255,.2);border-radius:4px;padding:0 4px}
+.ctrl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pb{width:64px;height:64px;border-radius:50%;border:0;background:#fff;color:var(--red);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);flex:none}
+.pb svg{width:26px;height:26px}
+.sm{height:44px;min-width:44px;border-radius:22px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:0 12px;font-weight:600;font-size:14px}
+.sm.on{background:#fff;color:var(--red)}
+.time{font-variant-numeric:tabular-nums;font-size:14px;opacity:.9;margin-left:auto;white-space:nowrap}
+.tl{position:relative;height:44px;margin-top:14px;cursor:pointer;touch-action:none}
+.tl .bar{position:absolute;left:0;right:0;top:19px;height:6px;border-radius:3px;background:rgba(255,255,255,.28)}
+.tl .fill{position:absolute;left:0;top:19px;height:6px;border-radius:3px;background:#fff;width:0}
+.tl .knob{position:absolute;top:13px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3);left:0}
+.tl .mk{position:absolute;top:14px;width:2px;height:16px;background:rgba(255,255,255,.7)}
+.chaps{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}
+.chaps button{flex:none;border:0;border-radius:10px;background:rgba(0,0,0,.18);color:#fff;padding:8px 12px;text-align:left;font-size:13px;line-height:1.25;min-height:44px}
+.chaps button b{display:block;font-size:14px}
+.chaps button.on{background:#fff;color:var(--red)}
+.loadmsg{font-size:13px;opacity:.85;margin-top:8px}
+</style>
+<header class="air" id="air">
+ <div class="wrap">
+  <div class="top">
+   <div class="logo"><span class="dot"></span>World Breaking News</div>
+   <div class="meta"><span class="chip">{{DATE_LABEL}}</span><span class="chip">Level A2 – B1</span><span class="chip" id="durchip">≈ {{DURATION_MIN}} min</span></div>
+  </div>
+  <div class="sub" aria-live="polite"><small id="subSec">Press play to start the news</small><p id="subTxt">Four world stories, read slowly and clearly – with words to learn and exercises to practise.</p></div>
+  <div class="ctrl">
+   <button class="pb" id="play" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor"><path id="ico" d="M7 4.5v15l13-7.5z"/></svg></button>
+   <button class="sm" id="back" aria-label="Back 10 seconds">−10s</button>
+   <button class="sm" id="fwd" aria-label="Forward 10 seconds">+10s</button>
+   <button class="sm" id="prev" aria-label="Previous sentence">‹ Sentence</button>
+   <button class="sm" id="next" aria-label="Next sentence">Sentence ›</button>
+   <button class="sm" id="rep" aria-label="Repeat sentence">Repeat</button>
+   <button class="sm" id="spd" aria-label="Playback speed">1×</button>
+   <span class="time"><span id="cur">0:00</span> / <span id="dur">0:00</span></span>
+  </div>
+  <div class="tl" id="tl" role="slider" aria-label="Position" tabindex="0"><div class="bar"></div><div class="fill" id="fill"></div><div id="marks"></div><div class="knob" id="knob"></div></div>
+  <div class="chaps" id="chaps"></div>
+  <div class="loadmsg" id="loadmsg"></div>
+ </div>
+ <audio id="au" preload="auto"></audio>
+</header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;padding:14px 14px 12px;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+.tabs a.on{color:var(--ink);border-color:var(--red)}
+.view{display:none;padding:28px 0 64px}.view.on{display:block}
+.vh{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.vh h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+.vh p{margin:0;color:var(--mute);flex-basis:100%}
+.tog{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+.tog button{border:1px solid var(--line);background:var(--soft);border-radius:22px;min-height:44px;padding:0 14px;font-size:14px;font-weight:600}
+.tog button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<nav class="tabs"><div class="wrap" id="tabs">
+ <a href="#listen">Listen &amp; read</a><a href="#headlines">Headlines</a><a href="#vocab">Vocabulary</a><a href="#quiz">Quiz</a><a href="#practice">Gap fill</a><a href="#expression">Expression</a>
+</div></nav>
+
+<main class="wrap">
+
+<style>
+.tr h3{font-size:20px;font-weight:800;margin:30px 0 8px;display:flex;align-items:baseline;gap:10px}
+.tr h3 span{font:600 13px Inter;color:var(--mute)}
+.tr p{margin:0 0 12px;font-size:17px;line-height:1.75;max-width:70ch}
+.s{cursor:pointer;border-radius:4px;transition:background .2s}
+.s:hover{background:var(--soft)}
+.s.now{background:var(--hl);box-shadow:0 0 0 3px var(--hl)}
+.kw{font-weight:600;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+.blind .tr p{filter:blur(6px);user-select:none}
+.blind .tr p:hover{filter:blur(4px)}
+.tip{position:fixed;z-index:20;max-width:280px;background:var(--ink);color:var(--bg);padding:10px 12px;border-radius:10px;font-size:14px;line-height:1.45;pointer-events:none;opacity:0;transition:opacity .15s}
+.tip.on{opacity:1}.tip i{opacity:.75}
+</style>
+<section class="view" id="v-listen">
+ <div class="vh"><h2>Today's programme</h2>
+  <div class="tog"><button id="follow" aria-pressed="true">Follow the voice</button><button id="blind" aria-pressed="false">Hide the text</button></div>
+  <p>Click any sentence to hear it. Underlined words are key vocabulary: point at them for the meaning.</p></div>
+ <div class="tr" id="tr"></div>
+</section>
+
+<style>
+.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.hc{border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.hc .cat{font-size:13px;font-weight:700;color:var(--red)}
+.hc h3{font-size:22px;font-weight:800}
+.hc p{margin:0;color:var(--mute)}
+.hc .fig{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:34px;line-height:1;color:var(--ink)}
+.hc .fig small{font:500 13px Inter;color:var(--mute);display:block;margin-top:4px}
+.src{font-size:14px;margin:0}.src a{color:var(--red);font-weight:600}
+.go{margin-top:auto;align-self:start;border:0;background:var(--red);color:#fff;border-radius:22px;min-height:44px;padding:0 16px;font-weight:600}
+</style>
+<section class="view" id="v-headlines">
+ <div class="vh"><h2>Today's headlines</h2><p>The four stories in two or three sentences. Press “Listen” to jump to the story.</p></div>
+ <div class="hg" id="hg"></div>
+</section>
+
+<style>
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.vc{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--soft);display:flex;flex-direction:column;gap:6px}
+.vc h3{font-size:20px;font-weight:800}
+.vc .pos{font-size:13px;color:var(--mute)}
+.vc .fr{font-weight:600;color:var(--red)}
+.vc .ex{font-style:italic;margin:0}
+.vc .def{margin:0}
+.vc button{align-self:start;margin-top:auto;border:1px solid var(--line);background:var(--bg);border-radius:22px;min-height:40px;padding:0 14px;font-size:14px;font-weight:600}
+.vc.known{opacity:.55}
+.vbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.vbar input{font:inherit;font-size:16px;padding:10px 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;flex:1 1 220px}
+.vbar span{color:var(--mute);font-size:14px}
+</style>
+<section class="view" id="v-vocab">
+ <div class="vh"><h2>Key vocabulary</h2><p>15 words from the programme. “Hear it” plays the sentence where the word appears. Tick the words you know.</p></div>
+ <div class="vbar"><input id="vq" type="search" placeholder="Search a word in English or French" aria-label="Search vocabulary"><span id="vcount"></span></div>
+ <div class="vg" id="vg"></div>
+</section>
+
+<style>
+.q{border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px}
+.q h3{font:600 18px/1.4 Inter;margin-bottom:12px}
+.q h3 b{color:var(--red);margin-right:6px}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opts button{border:2px solid var(--line);background:var(--bg);border-radius:12px;min-height:48px;padding:0 18px;font-weight:600}
+.opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--bg))}
+.fb{margin:10px 0 0;font-size:15px;color:var(--mute);min-height:1.5em}
+.score{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 20px;border-radius:16px;background:var(--soft);margin-top:8px}
+.score b{font-family:Archivo,Inter,sans-serif;font-size:40px;line-height:1}
+.reset{border:1px solid var(--line);background:var(--bg);border-radius:22px;min-height:44px;padding:0 16px;font-weight:600;margin-left:auto}
+</style>
+<section class="view" id="v-quiz">
+ <div class="vh"><h2>Listening comprehension</h2><p>Listen to the programme first, then answer. You see the answer at once.</p></div>
+ <div id="qz"></div>
+ <div class="score"><b id="qs">0 / 5</b><span id="qmsg">Answer the five questions.</span><button class="reset" id="qreset">Try again</button></div>
+</section>
+
+<style>
+.bank{display:flex;gap:8px;flex-wrap:wrap;padding:14px;border:2px dashed var(--red);border-radius:14px;margin-bottom:18px}
+.bank button{border:0;background:var(--red);color:#fff;border-radius:20px;min-height:40px;padding:0 14px;font-weight:600}
+.bank button.used{opacity:.3}
+.gl{list-style:none;padding:0;margin:0;counter-reset:g}
+.gl li{counter-increment:g;padding:12px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:2.2}
+.gl li::before{content:counter(g) ".";font-weight:700;color:var(--red);margin-right:8px}
+.gap{display:inline-block;min-width:130px;border:0;border-bottom:2px solid var(--ink);background:var(--soft);border-radius:6px 6px 0 0;padding:0 10px;min-height:36px;font-weight:600;vertical-align:baseline}
+.gap.sel{outline:3px solid #ffb300}
+.gap.ok{border-color:var(--ok);color:var(--ok)}.gap.no{border-color:var(--bad);color:var(--bad)}
+.gbtn{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.gbtn button{border:0;background:var(--ink);color:var(--bg);border-radius:22px;min-height:44px;padding:0 18px;font-weight:600}
+.gbtn button.alt{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+</style>
+<section class="view" id="v-practice">
+ <div class="vh"><h2>Vocabulary practice</h2><p>Click a gap, then click a word from the box. Use each word once.</p></div>
+ <div class="bank" id="bank"></div>
+ <ol class="gl" id="gl"></ol>
+ <div class="gbtn"><button id="gcheck">Check my answers</button><button class="alt" id="gclear">Clear</button><span id="gres" aria-live="polite"></span></div>
+</section>
+
+<style>
+.ex1{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:760px){.ex1{grid-template-columns:1fr}}
+.big{background:var(--red);color:#fff;border-radius:20px;padding:28px}
+.big h3{font-size:clamp(40px,7vw,64px);font-weight:800;line-height:1}
+.big p{margin:12px 0 0;font-size:18px}
+.rules p{margin:0 0 12px}
+.ok2{color:var(--ok);font-weight:700}.no2{color:var(--bad);font-weight:700}
+.try{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.try input{flex:1 1 240px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:44px}
+.try button{border:0;background:var(--ink);color:var(--bg);border-radius:12px;min-height:44px;padding:0 16px;font-weight:600}
+#tryres{margin-top:8px;font-size:15px}
+.q2{margin-top:28px;padding:20px;border-radius:16px;background:var(--soft)}
+.q2 h3{font-size:22px;font-weight:800;margin-bottom:6px}
+</style>
+{{EXPRESSION_SECTION}}
+</main>
+
+<div class="tip" id="tip"></div>
+
+<script type="text/plain" id="audiob64">{{AUDIO_B64}}</script>
+<script>
+{const au=document.getElementById('au');const b=document.getElementById('audiob64').textContent.trim();
+try{const s=atob(b);const u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);au.src=URL.createObjectURL(new Blob([u],{type:'audio/mpeg'}))}catch(e){au.src='data:audio/mpeg;base64,'+b}}
+</script>
+<script type="application/json" id="segdata">{{SEGMENTS}}</script>
+<script>
+{
+{{EPISODE_DATA}}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+const store={get(k,d){try{const v=localStorage.getItem('{{STORE_KEY}}:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('{{STORE_KEY}}:'+k,JSON.stringify(v))}catch(e){}}};
+
+const SEG=JSON.parse(document.getElementById('segdata').textContent);
+const au=$('#au');
+const total=()=>au.duration||SEG[SEG.length-1].e;
+const secStart=id=>SEG.find(s=>s.sec===id).s;
+
+/* keyword marking */
+function mark(text,seen){
+  let h=esc(text);
+  VOC.forEach((v,i)=>{if(seen&&seen.has(i))return;let done=false;h=h.replace(new RegExp(v[5].source,'gi'),m=>{if(done&&seen)return m;done=true;if(seen)seen.add(i);return `<span class="kw" data-v="${i}">${m}</span>`})});
+  return h;
+}
+
+/* transcript */
+let html='',lastP=-1,lastSec='',seen=new Set();
+SEG.forEach((s,i)=>{
+  if(s.sec!==lastSec){if(lastP>=0)html+='</p>';const c=SEC.find(x=>x.id===s.sec);html+=`<h3 id="h-${s.sec}">${esc(c.t)} <span>${esc(c.n)} · ${fmt(s.s)}</span></h3>`;lastSec=s.sec;lastP=-1}
+  if(s.p!==lastP){seen=new Set();if(lastP>=0&&!html.endsWith('</h3>'))html+='</p>';html+='<p>';lastP=s.p}
+  html+=`<span class="s" data-i="${i}">${mark(s.t,seen)}</span> `;
+});
+$('#tr').innerHTML=html+'</p>';
+
+/* chapters + marks */
+$('#chaps').innerHTML=SEC.map(c=>`<button data-c="${c.id}"><b>${esc(c.n)}</b>${esc(c.t)}</button>`).join('');
+function drawMarks(){$('#marks').innerHTML=SEC.slice(1).map(c=>`<span class="mk" style="left:${secStart(c.id)/total()*100}%"></span>`).join('')}
+drawMarks();
+
+/* player */
+let cur=-1,follow=true,repeatEnd=null;
+const play=()=>au.play().catch(()=>{$('#loadmsg').textContent='The audio could not start. Please press play again.'});
+function seek(t,go){au.currentTime=Math.max(0,Math.min(total()-.05,t));if(go)play()}
+function segAt(t){let lo=0,hi=SEG.length-1,r=0;while(lo<=hi){const m=(lo+hi)>>1;if(SEG[m].s<=t+.05){r=m;lo=m+1}else hi=m-1}return r}
+function update(){
+  const t=au.currentTime,p=t/total()*100;
+  $('#fill').style.width=p+'%';$('#knob').style.left=p+'%';$('#cur').textContent=fmt(t);
+  if(repeatEnd!==null&&t>=repeatEnd){au.pause();repeatEnd=null}
+  const i=segAt(t);
+  if(i!==cur){
+    cur=i;const s=SEG[i];
+    document.querySelectorAll('.s.now').forEach(e=>e.classList.remove('now'));
+    const el=document.querySelector(`.s[data-i="${i}"]`);el&&el.classList.add('now');
+    $('#subTxt').innerHTML=mark(s.t);
+    const c=SEC.find(x=>x.id===s.sec);$('#subSec').textContent=c.n+' · '+c.t;
+    document.querySelectorAll('#chaps button').forEach(b=>b.classList.toggle('on',b.dataset.c===s.sec));
+    if(follow&&el&&!au.paused&&location.hash.replace('#','')!=='headlines'&&$('#v-listen').classList.contains('on'))el.scrollIntoView({block:'center',behavior:'smooth'});
+    store.set('pos',t);
+  }
+}
+au.addEventListener('timeupdate',update);
+au.addEventListener('loadedmetadata',()=>{$('#dur').textContent=fmt(au.duration);drawMarks();const p=store.get('pos',0);if(p>5&&p<au.duration-5){au.currentTime=p;$('#loadmsg').textContent='Welcome back! The programme starts where you stopped ('+fmt(p)+').'}});
+au.addEventListener('play',()=>{$('#ico').setAttribute('d','M6 4h4v16H6zM14 4h4v16h-4z');$('#play').setAttribute('aria-label','Pause');$('#air').classList.add('playing')});
+au.addEventListener('pause',()=>{$('#ico').setAttribute('d','M7 4.5v15l13-7.5z');$('#play').setAttribute('aria-label','Play');$('#air').classList.remove('playing')});
+au.addEventListener('progress',()=>{try{const b=au.buffered;if(b.length&&au.duration){const pc=Math.round(b.end(b.length-1)/au.duration*100);$('#loadmsg').textContent=pc<100?'Loading audio… '+pc+'%':''}}catch(e){}});
+au.addEventListener('error',()=>{$('#loadmsg').textContent='The audio file did not load. Please reload the page.'});
+$('#dur').textContent=fmt(SEG[SEG.length-1].e);
+$('#play').onclick=()=>{repeatEnd=null;au.paused?play():au.pause()};
+$('#back').onclick=()=>seek(au.currentTime-10);
+$('#fwd').onclick=()=>seek(au.currentTime+10);
+$('#prev').onclick=()=>{const i=segAt(au.currentTime);const j=(au.currentTime-SEG[i].s>1.5)?i:Math.max(0,i-1);repeatEnd=null;seek(SEG[j].s,true)};
+$('#next').onclick=()=>{const i=Math.min(SEG.length-1,segAt(au.currentTime)+1);repeatEnd=null;seek(SEG[i].s,true)};
+$('#rep').onclick=()=>{const s=SEG[segAt(au.currentTime)];seek(s.s,true);repeatEnd=s.e+.1};
+const SP=[0.75,0.9,1,1.15];let spi=SP.indexOf(store.get('spd',1));if(spi<0)spi=2;
+function setSpd(){au.playbackRate=SP[spi];$('#spd').textContent=SP[spi]+'×';store.set('spd',SP[spi])}
+setSpd();$('#spd').onclick=()=>{spi=(spi+1)%SP.length;setSpd()};
+$('#chaps').onclick=e=>{const b=e.target.closest('button');if(b){repeatEnd=null;seek(secStart(b.dataset.c),true)}};
+$('#tr').onclick=e=>{const s=e.target.closest('.s');if(s){repeatEnd=null;seek(SEG[+s.dataset.i].s,true)}};
+const tl=$('#tl');let drag=false;
+const tlSeek=e=>{const r=tl.getBoundingClientRect();seek((e.clientX-r.left)/r.width*total())};
+tl.addEventListener('pointerdown',e=>{drag=true;tl.setPointerCapture(e.pointerId);tlSeek(e)});
+tl.addEventListener('pointermove',e=>{if(drag)tlSeek(e)});
+tl.addEventListener('pointerup',()=>drag=false);
+tl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){seek(au.currentTime+5);e.preventDefault()}if(e.key==='ArrowLeft'){seek(au.currentTime-5);e.preventDefault()}});
+document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return;if(e.code==='Space'&&!e.target.matches('button')){e.preventDefault();$('#play').click()}});
+
+/* toggles */
+$('#follow').onclick=function(){follow=!follow;this.setAttribute('aria-pressed',follow)};
+$('#blind').onclick=function(){const on=!document.body.classList.contains('blind');document.body.classList.toggle('blind',on);this.setAttribute('aria-pressed',on)};
+
+/* tooltip */
+const tip=$('#tip');
+document.addEventListener('pointerover',e=>{const k=e.target.closest('.kw[data-v]');if(!k){tip.classList.remove('on');return}const v=VOC[+k.dataset.v];tip.innerHTML=`<b>${esc(v[0])}</b> (${esc(v[1])})<br>${esc(v[2])}<br><i>${esc(v[3])}</i>`;const r=k.getBoundingClientRect();tip.style.left=Math.min(innerWidth-290,Math.max(8,r.left))+'px';tip.style.top=(r.bottom+8+280>innerHeight?r.top-110:r.bottom+8)+'px';tip.classList.add('on')});
+
+/* headlines */
+$('#hg').innerHTML=HEAD.map(h=>`<article class="hc"><span class="cat">${esc(h[1])}</span><h3>${esc(h[2])}</h3><div class="fig">${esc(h[3])}<small>${esc(h[4])}</small></div><p>${esc(h[5])}</p>${h[6]&&h[6].length?`<p class="src">Sources: ${h[6].map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(' · ')}</p>`:''}<button class="go" data-c="${h[0]}">▶ Listen to this story</button></article>`).join('');
+$('#hg').onclick=e=>{const b=e.target.closest('.go');if(b){repeatEnd=null;seek(secStart(b.dataset.c),true);location.hash='listen'}};
+
+/* vocabulary */
+let known=store.get('known',[]);
+function firstSeg(i){return SEG.findIndex(s=>new RegExp(VOC[i][5].source,'i').test(s.t))}
+function drawVoc(){
+  const q=$('#vq').value.trim().toLowerCase();
+  const list=VOC.map((v,i)=>[v,i]).filter(([v])=>!q||(v[0]+' '+v[3]+' '+v[2]).toLowerCase().includes(q));
+  $('#vg').innerHTML=list.map(([v,i])=>`<article class="vc${known.includes(i)?' known':''}"><span class="pos">${esc(v[1])}</span><h3>${esc(v[0])}</h3><p class="fr">${esc(v[3])}</p><p class="def">${esc(v[2])}</p><p class="ex">“${esc(v[4])}”</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto"><button data-h="${i}">▶ Hear it</button><button data-k="${i}" aria-pressed="${known.includes(i)}">${known.includes(i)?'✓ I know it':'I know it'}</button></div></article>`).join('')||'<p>No word found.</p>';
+  $('#vcount').textContent=known.length+' / '+VOC.length+' words known';
+}
+drawVoc();$('#vq').oninput=drawVoc;
+$('#vg').onclick=e=>{const h=e.target.closest('[data-h]'),k=e.target.closest('[data-k]');
+  if(h){const j=firstSeg(+h.dataset.h);if(j>=0){const s=SEG[j];seek(s.s,true);repeatEnd=s.e+.1}}
+  if(k){const i=+k.dataset.k;known=known.includes(i)?known.filter(x=>x!==i):[...known,i];store.set('known',known);drawVoc()}};
+
+/* quiz */
+let qa=store.get('quiz',{});
+function drawQuiz(){
+  $('#qz').innerHTML=QZ.map((q,i)=>{const a=qa[i];return `<div class="q"><h3><b>${i+1}.</b>${q[1].length===2?'True or false? ':''}${esc(q[0])}</h3><div class="opts">${q[1].map((o,j)=>`<button data-q="${i}" data-o="${j}" class="${a===undefined?'':j===q[2]?'ok':j===a?'no':''}" ${a!==undefined?'disabled':''}>${esc(o)}</button>`).join('')}</div><p class="fb">${a===undefined?'':(a===q[2]?'✓ Correct! ':'✗ Not quite. ')+esc(q[3])}</p></div>`}).join('');
+  const n=Object.keys(qa).length,ok=Object.entries(qa).filter(([i,a])=>QZ[i][2]===a).length;
+  $('#qs').textContent=ok+' / '+QZ.length;
+  $('#qmsg').textContent=n<QZ.length?'Answer the five questions.':ok===5?'Excellent! You understood everything.':ok>=3?'Good job! Listen again to check the other answers.':'Listen to the programme again, then try again.';
+}
+drawQuiz();
+$('#qz').onclick=e=>{const b=e.target.closest('[data-q]');if(!b)return;qa[b.dataset.q]=+b.dataset.o;store.set('quiz',qa);drawQuiz()};
+$('#qreset').onclick=()=>{qa={};store.set('quiz',qa);drawQuiz()};
+
+/* gap fill */
+const BANK={{WORD_BANK}};
+let fill=Array(GAPS.length).fill(''),sel=0;
+function drawGaps(){
+  $('#bank').innerHTML=BANK.map(w=>`<button data-w="${esc(w)}" class="${fill.includes(w)?'used':''}">${esc(w)}</button>`).join('');
+  $('#gl').innerHTML=GAPS.map((g,i)=>`<li>${esc(g[0])}<button class="gap${i===sel?' sel':''}" data-g="${i}" aria-label="Gap ${i+1}">${esc(fill[i]||'…')}</button>${esc(g[2])}</li>`).join('');
+}
+drawGaps();
+$('#gl').onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;const i=+b.dataset.g;if(sel===i&&fill[i]){fill[i]=''}sel=i;$('#gres').textContent='';drawGaps()};
+$('#bank').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;const w=b.dataset.w;const was=fill.indexOf(w);if(was>=0)fill[was]='';fill[sel]=w;const nx=fill.findIndex(x=>!x);sel=nx<0?sel:nx;$('#gres').textContent='';drawGaps()};
+$('#gcheck').onclick=()=>{drawGaps();let ok=0;document.querySelectorAll('.gap').forEach((b,i)=>{b.classList.remove('sel');const r=fill[i]===GAPS[i][1];if(r)ok++;b.classList.add(r?'ok':'no')});$('#gres').textContent=ok+' / '+GAPS.length+' correct'+(ok===GAPS.length?' – perfect!':'. Red words are wrong: change them and check again.')};
+$('#gclear').onclick=()=>{fill=Array(GAPS.length).fill('');sel=0;$('#gres').textContent='';drawGaps()};
+
+/* expression check */
+{{CHECK_JS}}
+
+/* routing */
+const V=['listen','headlines','vocab','quiz','practice','expression'];
+function route(){const h=location.hash.replace('#','');const tb=document.querySelector('.tabs');if(scrollY>tb.offsetTop)scrollTo({top:tb.offsetTop});const v=V.includes(h)?h:'listen';V.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v))}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

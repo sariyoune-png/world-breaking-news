@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-14",
+ "dateLabel": "Monday 14 December 2026",
+ "title": "World Breaking News – 14 December",
+ "storeKey": "wbn1214",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "g20",
+   "n": "News 1",
+   "t": "The G20 summit in Miami"
+  },
+  {
+   "id": "trade",
+   "n": "News 2",
+   "t": "Canada and India: a big trade deal"
+  },
+  {
+   "id": "sky",
+   "n": "News 3",
+   "t": "The Geminid meteor shower"
+  },
+  {
+   "id": "sport",
+   "n": "News 4",
+   "t": "Arsenal 4–1 Bournemouth"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to wrap up"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "summit",
+   "type": "noun",
+   "definition": "an important meeting between the leaders of different countries",
+   "french": "sommet",
+   "example": "Leaders are meeting in Miami for the G20 summit.",
+   "match": "\\bsummits?\\b"
+  },
+  {
+   "word": "to host",
+   "type": "verb",
+   "definition": "to organise an event and welcome the guests",
+   "french": "accueillir, organiser",
+   "example": "This year, the United States hosts the summit.",
+   "match": "\\bhost(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "agenda",
+   "type": "noun",
+   "definition": "the list of subjects for a meeting",
+   "french": "ordre du jour, programme",
+   "example": "Energy is on the agenda.",
+   "match": "\\bagenda\\b"
+  },
+  {
+   "word": "trade deal",
+   "type": "noun",
+   "definition": "an agreement between countries about how they buy and sell things",
+   "french": "accord commercial",
+   "example": "Canada and India agreed on a trade deal.",
+   "match": "\\btrade deals?\\b"
+  },
+  {
+   "word": "tariff",
+   "type": "noun",
+   "definition": "a tax on goods that come from another country",
+   "french": "droit de douane",
+   "example": "The deal will cut tariffs on most trade.",
+   "match": "\\btariffs?\\b"
+  },
+  {
+   "word": "to export",
+   "type": "verb",
+   "definition": "to sell goods to another country",
+   "french": "exporter",
+   "example": "India will export more clothes to Canada.",
+   "match": "\\bexport(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "to wrap up",
+   "type": "phrasal verb",
+   "definition": "to finish something",
+   "french": "conclure, terminer",
+   "example": "The two countries wrapped up their talks.",
+   "match": "\\bwrap(?:ped|ping|s)? (?:it )?up\\b"
+  },
+  {
+   "word": "meteor shower",
+   "type": "noun",
+   "definition": "a time when we can see many shooting stars in one night",
+   "french": "pluie d’étoiles filantes",
+   "example": "The Geminid meteor shower was last night.",
+   "match": "\\bmeteor showers?\\b"
+  },
+  {
+   "word": "shooting star",
+   "type": "noun",
+   "definition": "a small rock from space that burns and makes a line of light",
+   "french": "étoile filante",
+   "example": "I saw ten shooting stars!",
+   "match": "\\bshooting stars?\\b"
+  },
+  {
+   "word": "asteroid",
+   "type": "noun",
+   "definition": "a big rock that travels around the Sun",
+   "french": "astéroïde",
+   "example": "The Geminids come from an asteroid.",
+   "match": "\\basteroids?\\b"
+  },
+  {
+   "word": "peak",
+   "type": "noun",
+   "definition": "the moment when something is at its highest level",
+   "french": "pic, sommet",
+   "example": "Last night was the peak of the shower.",
+   "match": "\\bpeak\\b"
+  },
+  {
+   "word": "atmosphere",
+   "type": "noun",
+   "definition": "the air around the Earth",
+   "french": "atmosphère",
+   "example": "The meteor burns in the atmosphere.",
+   "match": "\\batmosphere\\b"
+  },
+  {
+   "word": "penalty",
+   "type": "noun",
+   "definition": "a free shot at the goal after a foul",
+   "french": "penalty, tir au but",
+   "example": "Arsenal scored first with a penalty.",
+   "match": "\\bpenalty\\b"
+  },
+  {
+   "word": "captain",
+   "type": "noun",
+   "definition": "the leader of a team on the pitch",
+   "french": "capitaine",
+   "example": "The captain scored two goals.",
+   "match": "\\bcaptain\\b"
+  },
+  {
+   "word": "lead",
+   "type": "noun",
+   "definition": "the distance between the first team and the others",
+   "french": "avance (en tête)",
+   "example": "Arsenal have a lead of six points.",
+   "match": "\\blead\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "g20",
+   "category": "Politics · World",
+   "headline": "G20 leaders meet in Miami",
+   "figure": "21st",
+   "figureLabel": "G20 summit – 14 and 15 December",
+   "summary": "Leaders of the world’s biggest economies are meeting at a golf resort near Miami. On the agenda: growth, energy and artificial intelligence. A dinner between Donald Trump and Xi Jinping is expected."
+  },
+  {
+   "section": "trade",
+   "category": "Economy · Trade",
+   "headline": "Canada and India wrap up a trade deal",
+   "figure": "95%+",
+   "figureLabel": "of their trade with fewer or no tariffs",
+   "summary": "After about sixteen years of on-and-off talks, Canada and India finished negotiations on Saturday. India will export clothes and carpets without tariffs; Canada will sell lentils and peas. They plan to sign the deal in 2027."
+  },
+  {
+   "section": "sky",
+   "category": "Science · Space",
+   "headline": "The Geminids light up the sky",
+   "figure": "150",
+   "figureLabel": "shooting stars per hour in a perfect dark sky",
+   "summary": "The strongest meteor shower of the year reached its peak last night. The Geminids come from an asteroid, not a comet. You can still see some shooting stars until about 20 December."
+  },
+  {
+   "section": "sport",
+   "category": "Sport · Football",
+   "headline": "Arsenal 4 – 1 Bournemouth",
+   "figure": "+6 pts",
+   "figureLabel": "Arsenal’s lead at the top of the Premier League",
+   "summary": "After six games without a win, Arsenal beat Bournemouth at home. Captain Martin Odegaard scored twice. Manchester City and Liverpool both drew on Saturday."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Where is the G20 summit this year?",
+   "options": [
+    "Near Miami, in the United States",
+    "In London",
+    "In Ottawa, in Canada"
+   ],
+   "answer": 0,
+   "explanation": "The summit is at a golf resort near Miami, Florida, on 14 and 15 December."
+  },
+  {
+   "question": "The Canada–India deal will cut or remove tariffs on more than 95% of their trade.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "True: tariffs will be cut or removed on more than 95% of their trade."
+  },
+  {
+   "question": "When will Canada and India sign the trade deal?",
+   "options": [
+    "This week",
+    "In 2027",
+    "In 2030"
+   ],
+   "answer": 1,
+   "explanation": "They finished the talks, but they will sign the deal in 2027."
+  },
+  {
+   "question": "Where do the Geminids come from?",
+   "options": [
+    "A comet",
+    "An asteroid",
+    "The Moon"
+   ],
+   "answer": 1,
+   "explanation": "Most meteor showers come from comets, but the Geminids come from an asteroid."
+  },
+  {
+   "question": "How many points ahead are Arsenal at the top of the Premier League?",
+   "options": [
+    "Three",
+    "Six",
+    "Ten"
+   ],
+   "answer": 1,
+   "explanation": "Six points: Arsenal have 34 points after 15 games."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "World leaders are meeting in Miami for the G20 ",
+   "answer": "summit",
+   "after": "."
+  },
+  {
+   "before": "A ",
+   "answer": "tariff",
+   "after": " is a tax on goods from another country."
+  },
+  {
+   "before": "Canada and India ",
+   "answer": "wrapped up",
+   "after": " their talks after many years."
+  },
+  {
+   "before": "India will ",
+   "answer": "export",
+   "after": " more clothes and carpets to Canada."
+  },
+  {
+   "before": "The Geminid ",
+   "answer": "meteor shower",
+   "after": " is the strongest of the year."
+  },
+  {
+   "before": "The Geminids come from an ",
+   "answer": "asteroid",
+   "after": ", not from a comet."
+  },
+  {
+   "before": "Arsenal scored their first goal with a ",
+   "answer": "penalty",
+   "after": "."
+  },
+  {
+   "before": "Arsenal now have a ",
+   "answer": "lead",
+   "after": " of six points at the top of the table."
+  }
+ ],
+ "wordBank": [
+  "lead",
+  "export",
+  "asteroid",
+  "summit",
+  "penalty",
+  "wrapped up",
+  "tariff",
+  "meteor shower"
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-17",
+ "dateLabel": "Thursday 17 December 2026",
+ "title": "World Breaking News – 17 December",
+ "storeKey": "wbn20261217",
+ "status": "draft",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "burnham",
+   "n": "News 1",
+   "t": "Burnham unveils a ten-year plan"
+  },
+  {
+   "id": "tiktok",
+   "n": "News 2",
+   "t": "A record fine for TikTok"
+  },
+  {
+   "id": "space",
+   "n": "News 3",
+   "t": "Europe starts its own astronaut programme"
+  },
+  {
+   "id": "bond",
+   "n": "News 4",
+   "t": "A rock star James Bond"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to kick off"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "senate",
+   "type": "noun",
+   "definition": "A chamber in a parliament where chosen representatives make laws.",
+   "french": "sénat",
+   "example": "The new senate would be chosen by voters.",
+   "match": "\\bsenates?\\b"
+  },
+  {
+   "word": "treacle",
+   "type": "noun",
+   "definition": "A thick, sticky, sweet liquid.",
+   "french": "mélasse",
+   "example": "Walking through treacle is slow and difficult.",
+   "match": "\\btreacle\\b"
+  },
+  {
+   "word": "showdown",
+   "type": "noun",
+   "definition": "A big argument or fight that decides who wins.",
+   "french": "confrontation",
+   "example": "The two leaders are heading for a showdown.",
+   "match": "\\bshowdowns?\\b"
+  },
+  {
+   "word": "nationalisation",
+   "type": "noun",
+   "definition": "When the state takes ownership of a company or industry.",
+   "french": "nationalisation",
+   "example": "Nationalisation of the railways is a big political topic.",
+   "match": "\\bnationalisation\\b"
+  },
+  {
+   "word": "fine",
+   "type": "noun",
+   "definition": "Money that you must pay for breaking a rule.",
+   "french": "amende",
+   "example": "The company paid a big fine.",
+   "match": "\\bfin(?:e|es|ed)\\b"
+  },
+  {
+   "word": "addictive",
+   "type": "adjective",
+   "definition": "Making you want more and more, so it is hard to stop.",
+   "french": "qui rend accro",
+   "example": "Some games are very addictive.",
+   "match": "\\baddictive\\b"
+  },
+  {
+   "word": "compulsive",
+   "type": "adjective",
+   "definition": "Done again and again without really choosing to.",
+   "french": "compulsif",
+   "example": "He has a compulsive need to check his phone.",
+   "match": "\\bcompulsive\\b"
+  },
+  {
+   "word": "appeal",
+   "type": "verb",
+   "definition": "To ask for a decision to be looked at again.",
+   "french": "faire appel",
+   "example": "The company will appeal against the decision.",
+   "match": "\\bappeal(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "vulnerable",
+   "type": "adjective",
+   "definition": "Needing extra protection because it is easy to be hurt.",
+   "french": "vulnérable",
+   "example": "Children are more vulnerable online.",
+   "match": "\\bvulnerable\\b"
+  },
+  {
+   "word": "summit",
+   "type": "noun",
+   "definition": "A big meeting of leaders or ministers.",
+   "french": "sommet",
+   "example": "The summit lasted two days.",
+   "match": "\\bsummits?\\b"
+  },
+  {
+   "word": "fund",
+   "type": "noun",
+   "definition": "A sum of money kept for a special purpose.",
+   "french": "fonds",
+   "example": "The government created a fund for new schools.",
+   "match": "\\bfunds?\\b"
+  },
+  {
+   "word": "independent",
+   "type": "adjective",
+   "definition": "Not needing help from other people or countries.",
+   "french": "indépendant",
+   "example": "She wants to be independent and live alone.",
+   "match": "\\bindependent\\b"
+  },
+  {
+   "word": "director",
+   "type": "noun",
+   "definition": "The person who leads the making of a film.",
+   "french": "réalisateur",
+   "example": "The director chose a new actor.",
+   "match": "\\bdirectors?\\b"
+  },
+  {
+   "word": "humour",
+   "type": "noun",
+   "definition": "The quality of being funny.",
+   "french": "humour",
+   "example": "My teacher has a great sense of humour.",
+   "match": "\\bhumour\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "burnham",
+   "category": "Politics · UK",
+   "headline": "Burnham wants an elected senate",
+   "figure": "2030",
+   "figureLabel": "Year Burnham wants to replace the House of Lords",
+   "summary": "Prime Minister Andy Burnham published a ten-year plan for Britain. He wants to replace the House of Lords with an elected senate by twenty thirty. He also wants failing water companies to become public or not-for-profit.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
+    }
+   ]
+  },
+  {
+   "section": "tiktok",
+   "category": "Economy · Technology",
+   "headline": "TikTok gets a record EU fine",
+   "figure": "1.91bn euros",
+   "figureLabel": "Record fine from the European Commission",
+   "summary": "The European Commission fined TikTok a record amount for its addictive design. It also told the company to change its app. TikTok disagrees with the decision and will appeal.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users"
+    }
+   ]
+  },
+  {
+   "section": "space",
+   "category": "Science · Space",
+   "headline": "Europe plans its own space flights",
+   "figure": "260m euros",
+   "figureLabel": "First fund for the new programme",
+   "summary": "European ministers voted to start Europe's first human space flight programme. They agreed a first fund of two hundred sixty million euros. The long project wants to make Europe an independent space power.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+    }
+   ]
+  },
+  {
+   "section": "bond",
+   "category": "Culture · Film",
+   "headline": "Villeneuve: Pattinson is a rock star Bond",
+   "figure": "007",
+   "figureLabel": "Robert Pattinson will play the next James Bond",
+   "summary": "Director Denis Villeneuve says Robert Pattinson will be a rock star James Bond. He chose the actor because of his humour and his unexpected moments. He spoke on BBC Radio 4 to promote Dune: Part Three.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "When does Andy Burnham want to replace the House of Lords with a senate?",
+   "options": [
+    "By twenty thirty",
+    "By twenty twenty-seven",
+    "By twenty forty"
+   ],
+   "answer": 0,
+   "explanation": "Burnham wants the new senate of the nations and regions by twenty thirty."
+  },
+  {
+   "question": "True or False: The TikTok fine from the European Commission is a record.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "The European Commission fined TikTok a record one point nine one billion euros."
+  },
+  {
+   "question": "What does TikTok say about the decision?",
+   "options": [
+    "It accepts the fine and will change nothing.",
+    "It strongly disagrees and will appeal.",
+    "It will leave Europe."
+   ],
+   "answer": 1,
+   "explanation": "The company strongly disagrees with the decision and will appeal."
+  },
+  {
+   "question": "How big is the first fund for the European human space flight programme?",
+   "options": [
+    "Two hundred sixty million euros",
+    "Ten billion euros",
+    "One point nine billion euros"
+   ],
+   "answer": 0,
+   "explanation": "Ministers gave the green light to a fund of two hundred sixty million euros. Ten billion euros is the cost of the whole project."
+  },
+  {
+   "question": "True or False: Denis Villeneuve says Robert Pattinson will be a rock star James Bond.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "Villeneuve spoke on BBC Radio 4 and said Pattinson will be a rock star Bond."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "Burnham wants to replace the House of Lords with an elected ",
+   "answer": "senate",
+   "after": "."
+  },
+  {
+   "before": "The European Commission gave TikTok a record ",
+   "answer": "fine",
+   "after": "."
+  },
+  {
+   "before": "The Commission says the design of the app is ",
+   "answer": "addictive",
+   "after": "."
+  },
+  {
+   "before": "TikTok disagrees with the decision and will ",
+   "answer": "appeal",
+   "after": "."
+  },
+  {
+   "before": "Europe wants to become an ",
+   "answer": "independent",
+   "after": "space power."
+  },
+  {
+   "before": "Ministers gave the green light to a ",
+   "answer": "fund",
+   "after": "of two hundred sixty million euros."
+  },
+  {
+   "before": "Villeneuve likes Pattinson's ability to bring ",
+   "answer": "humour",
+   "after": "to the role."
+  },
+  {
+   "before": "The plan could cause a royal ",
+   "answer": "showdown",
+   "after": "over the House of Lords."
+  }
+ ],
+ "wordBank": [
+  "fund",
+  "fine",
+  "senate",
+  "addictive",
+  "appeal",
+  "showdown",
+  "humour",
+  "independent"
+ ]
+}

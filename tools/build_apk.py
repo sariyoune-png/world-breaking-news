@@ -105,6 +105,8 @@ def main():
     dexer = tool(sdk, ["d8", "dalvik-exchange", "dx"])
     zipalign, apksigner = tool(sdk, ["zipalign"]), tool(sdk, ["apksigner"])
     javac = java_tool("javac")
+    # d8.bat and apksigner.bat need JAVA_HOME: use the JDK that has this javac (e.g. Android Studio's jbr)
+    os.environ.setdefault("JAVA_HOME", str(pathlib.Path(javac).resolve().parent.parent))
     print("SDK:", sdk, "| android.jar:", jar.parent.name)
 
     if WORK.exists():

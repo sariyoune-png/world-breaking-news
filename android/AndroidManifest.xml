@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.wbn.learn" android:versionCode="1" android:versionName="1.0">
     <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
+    <!-- The app opens the website to get new episodes (offline: the episodes inside the app) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application android:label="World Breaking News" android:icon="@drawable/icon"
         android:allowBackup="true" android:hardwareAccelerated="true">
         <activity android:name=".MainActivity" android:exported="true"

@@ -74,6 +74,9 @@ tools/pronunciation.json   global spoken spellings (names, acronyms)
    (works offline). It uses the Android SDK from Android Studio. It is signed with `android/wbn.keystore`:
    never delete or change this key, or the phone refuses the update. versionCode grows by itself.
    Tell the owner to copy the APK to his phone and install it over the old one (progress is kept).
+   Since 17 Dec 2026 the app is **online first**: it opens the website (SITE in MainActivity.java), so new
+   published episodes appear on the phone without a new APK. Without internet it opens the episodes inside the APK.
+   A new APK is only needed when the app itself changes (or to refresh the offline episodes).
 9. **Deliver:** give the owner the HTML file from `dist/`. Tell him the 4 stories in short simple English, with sources.
 
 ## The daily robot (GitHub Actions)

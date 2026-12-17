@@ -2,7 +2,7 @@ name: Daily episode
 # Every morning: news -> script (Claude API) -> voice -> audio in a release -> draft on the website -> issue (email)
 on:
   schedule:
-    - cron: "17 5 * * *"      # 05:17 UTC. GitHub can start a little late.
+    - cron: "17 7 * * *"      # 07:17 UTC = 08:17 in Morocco (UTC+1; 07:17 during Ramadan). GitHub can start a little late.
   workflow_dispatch:
 
 permissions:

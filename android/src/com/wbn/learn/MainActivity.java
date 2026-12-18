@@ -8,6 +8,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.view.Window;
 import android.view.WindowManager;
+import android.webkit.WebBackForwardList;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
@@ -23,11 +24,16 @@ public class MainActivity extends Activity {
     // The GitHub Pages website. Change it here if the repository moves.
     private static final String SITE = "https://sariyoune-png.github.io/world-breaking-news/";
     private static final String OFFLINE = "file:///android_asset/index.html";
-    private static final long REFRESH_MS = 30 * 60 * 1000L;   // reload the home page after 30 min in the background
 
     private WebView web;
-    private long loadedAt;
-    private boolean clearHistory;
+    private boolean clearHistory;   // after loading the list: forget older pages, so Back closes the app
+    private boolean wasPaused;      // the app went to the background at least once
+
+    /** The list of episodes (online or offline). Episode pages are not the list. */
+    private static boolean isHome(String u) {
+        return u == null || u.equals(SITE) || u.startsWith(SITE + "?") || u.equals(OFFLINE)
+                || u.equals(SITE + "index.html") || u.startsWith(SITE + "index.html?");
+    }
 
     @Override
     protected void onCreate(Bundle state) {
@@ -49,6 +55,7 @@ public class MainActivity extends Activity {
         web.setWebChromeClient(new WebChromeClient());
         web.setWebViewClient(new WebViewClient() {
             private boolean open(String url) {
+                if (url.startsWith(SITE) && isHome(url) && !url.contains("?t=")) { home(); return true; }  // "All episodes": newest list
                 if (url.startsWith(SITE) || url.startsWith("file:")) return false;   // our pages stay in the app
                 if (url.startsWith("http://") || url.startsWith("https://") || url.startsWith("mailto:")) {
                     try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (Exception e) { }
@@ -67,19 +74,19 @@ public class MainActivity extends Activity {
             @Override public void onReceivedError(WebView v, int code, String desc, String url) {   // Android 5 and 6
                 offline(url);
             }
-            // Forget the failed online page, so the Back button closes the app instead of trying it again.
+            // The list is loaded: forget older pages (and a failed online try), so Back closes the app.
             @Override public void onPageFinished(WebView v, String url) {
-                if (clearHistory && OFFLINE.equals(url)) { clearHistory = false; v.clearHistory(); }
+                if (clearHistory && isHome(url)) { clearHistory = false; v.clearHistory(); }
             }
         });
         setContentView(web);
-        if (state != null && web.restoreState(state) != null) loadedAt = System.currentTimeMillis();
-        else home();
+        if (state == null || web.restoreState(state) == null) home();
     }
 
+    /** Load the newest list of episodes from the website (offline: the list inside the app). */
     private void home() {
-        loadedAt = System.currentTimeMillis();
-        web.loadUrl(SITE + "?t=" + loadedAt);   // ?t= skips the phone's cache, so the newest episode list shows
+        clearHistory = true;
+        web.loadUrl(SITE + "?t=" + System.currentTimeMillis());   // ?t= skips the phone's cache
     }
 
     private void offline(String failedUrl) {
@@ -90,19 +97,28 @@ public class MainActivity extends Activity {
     }
 
     @Override
+    protected void onPause() {
+        super.onPause();
+        wasPaused = true;
+    }
+
+    @Override
     protected void onResume() {
         super.onResume();
-        // Back after a long time on the home page (online or offline): look for new episodes again.
-        String u = web.getUrl();
-        boolean onHome = u == null || u.startsWith(SITE + "?") || u.equals(SITE) || u.equals(OFFLINE);
-        if (onHome && System.currentTimeMillis() - loadedAt > REFRESH_MS) home();
+        // Every time the app comes back to the list, load the newest list.
+        // An episode page is not reloaded, so the audio does not stop.
+        if (wasPaused && isHome(web.getUrl())) home();
     }
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
 
     @Override
     public void onBackPressed() {
-        if (web.canGoBack()) web.goBack(); else super.onBackPressed();
+        if (!web.canGoBack()) { super.onBackPressed(); return; }
+        WebBackForwardList h = web.copyBackForwardList();
+        String prev = h.getCurrentIndex() > 0 ? h.getItemAtIndex(h.getCurrentIndex() - 1).getUrl() : null;
+        if (prev != null && isHome(prev)) home();   // back to the list: the newest list, not the old copy
+        else web.goBack();
     }
 
     @Override protected void onDestroy() { if (web != null) web.destroy(); super.onDestroy(); }

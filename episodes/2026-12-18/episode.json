@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-18",
+ "dateLabel": "Friday 18 December 2026",
+ "title": "World Breaking News – 18 December",
+ "storeKey": "wbn20261218",
+ "status": "draft",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "impeachment",
+   "n": "News 1",
+   "t": "Sara Duterte accepts her impeachment conviction"
+  },
+  {
+   "id": "japan",
+   "n": "News 2",
+   "t": "Japan raises interest rates again"
+  },
+  {
+   "id": "climate",
+   "n": "News 3",
+   "t": "2026 is set to be the UK's warmest year"
+  },
+  {
+   "id": "darts",
+   "n": "News 4",
+   "t": "Gerwyn Price crashes out of the World Darts Championship"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to pull off"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "impeachment",
+   "type": "noun",
+   "definition": "a formal process where a parliament accuses and judges a senior official",
+   "french": "la mise en accusation, la destitution",
+   "example": "The impeachment trial lasted several days.",
+   "match": "\\bimpeachments?\\b"
+  },
+  {
+   "word": "conviction",
+   "type": "noun",
+   "definition": "an official decision that a person is guilty",
+   "french": "la condamnation",
+   "example": "He accepted the conviction and did not appeal.",
+   "match": "\\bconvictions?\\b"
+  },
+  {
+   "word": "lobby",
+   "type": "verb",
+   "definition": "to try to persuade politicians, often in private",
+   "french": "faire pression, faire du lobbying",
+   "example": "Companies often lobby the government about new laws.",
+   "match": "\\blobby(?:ing)?\\b"
+  },
+  {
+   "word": "disqualify",
+   "type": "verb",
+   "definition": "to stop someone from taking part",
+   "french": "disqualifier, rendre inéligible",
+   "example": "The rules disqualify anyone who cheats.",
+   "match": "\\bdisqualif(?:y|ies|ied)\\b"
+  },
+  {
+   "word": "frontrunner",
+   "type": "noun",
+   "definition": "the person most likely to win a race or election",
+   "french": "le favori",
+   "example": "She is the frontrunner in the race.",
+   "match": "\\bfrontrunners?\\b"
+  },
+  {
+   "word": "central bank",
+   "type": "noun",
+   "definition": "the national bank that controls the money system and sets the main interest rate",
+   "french": "la banque centrale",
+   "example": "The central bank decided to raise rates.",
+   "match": "\\bcentral banks?\\b"
+  },
+  {
+   "word": "inflation",
+   "type": "noun",
+   "definition": "a rise in prices over time, so your money buys less",
+   "french": "l'inflation",
+   "example": "Inflation makes food more expensive for families.",
+   "match": "\\binflation\\b"
+  },
+  {
+   "word": "boom",
+   "type": "noun",
+   "definition": "a period of fast growth",
+   "french": "l'essor, le boom",
+   "example": "The country had a boom in tourism.",
+   "match": "\\bbooms?\\b"
+  },
+  {
+   "word": "record",
+   "type": "noun",
+   "definition": "the highest or best number ever measured",
+   "french": "le record",
+   "example": "This summer set a new temperature record.",
+   "match": "\\brecords?\\b"
+  },
+  {
+   "word": "heatwave",
+   "type": "noun",
+   "definition": "several days of unusually hot weather",
+   "french": "la vague de chaleur",
+   "example": "During the heatwave, people stayed inside at noon.",
+   "match": "\\bheatwaves?\\b"
+  },
+  {
+   "word": "frequent",
+   "type": "adjective",
+   "definition": "happening often",
+   "french": "fréquent",
+   "example": "Frequent rain made the trip difficult.",
+   "match": "\\bfrequent\\b"
+  },
+  {
+   "word": "seed",
+   "type": "noun",
+   "definition": "a player with a high ranking before a tournament starts",
+   "french": "la tête de série",
+   "example": "The top seed won the first match easily.",
+   "match": "\\bseeds?\\b"
+  },
+  {
+   "word": "upset",
+   "type": "noun",
+   "definition": "a result when a weaker player or team beats a stronger one",
+   "french": "la surprise, l'exploit",
+   "example": "The small club caused a big upset.",
+   "match": "\\bupsets?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "impeachment",
+   "category": "Politics · Philippines",
+   "headline": "Sara Duterte accepts impeachment conviction",
+   "figure": "2028",
+   "figureLabel": "the election she can no longer run in",
+   "summary": "Philippine senators found Vice-President Sara Duterte guilty of unexplained wealth in an impeachment trial. She says she accepts the conviction. It also stops her from running for president in 2028, where she was the frontrunner.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    }
+   ]
+  },
+  {
+   "section": "japan",
+   "category": "Economy · Japan",
+   "headline": "Bank of Japan lifts interest rates again",
+   "figure": "1.5%",
+   "figureLabel": "Japan's key interest rate, the highest since 1995",
+   "summary": "The Bank of Japan raised its interest rate for the third time this year. The key rate is now one point five percent, as the bank tries to control inflation. Japan ends the year with the most rate rises since 1989.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "category": "Environment · UK",
+   "headline": "2026 set to be UK's warmest year",
+   "figure": "2nd",
+   "figureLabel": "record-warm year in a row, expected",
+   "summary": "The Met Office says 2026 is expected to be the warmest year on record in the UK. It beats the record for the second year in a row. The Met Office also expects hotter summers and more frequent heatwaves in the coming years.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo"
+    }
+   ]
+  },
+  {
+   "section": "darts",
+   "category": "Sport · Darts",
+   "headline": "Third seed Price loses in round one",
+   "figure": "3 - 2",
+   "figureLabel": "Raymond Smith's win over Gerwyn Price",
+   "summary": "Third seed Gerwyn Price lost three to two to Australian Raymond Smith in the first round of the World Darts Championship. Smith is ranked number 135 in the world. It is the biggest shock of the tournament so far, according to the BBC.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "What did the Philippine senators find about Sara Duterte?",
+   "options": [
+    "She was guilty of unexplained wealth",
+    "She was not guilty",
+    "She decided to resign"
+   ],
+   "answer": 0,
+   "explanation": "The senators, acting as impeachment judges, found her guilty of amassing unexplained wealth."
+  },
+  {
+   "question": "True or False: The Bank of Japan lowered its interest rate this time.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False. The Bank of Japan raised its interest rate for the third time this year."
+  },
+  {
+   "question": "According to Al Jazeera, what is Japan's key interest rate now?",
+   "options": [
+    "One point five percent",
+    "Five percent",
+    "Ten percent"
+   ],
+   "answer": 0,
+   "explanation": "Al Jazeera says the Bank of Japan lifted its key rate to one point five percent."
+  },
+  {
+   "question": "What does the Met Office expect in the coming years?",
+   "options": [
+    "Colder summers",
+    "More frequent heatwaves"
+   ],
+   "answer": 1,
+   "explanation": "The Met Office says we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures."
+  },
+  {
+   "question": "Who beat Gerwyn Price at the World Darts Championship?",
+   "options": [
+    "Raymond Smith from Australia",
+    "Jonny Clayton from Wales"
+   ],
+   "answer": 0,
+   "explanation": "Australian Raymond Smith won three to two against the third seed."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "In an ",
+   "answer": "impeachment",
+   "after": " trial, senators act as judges for a senior official."
+  },
+  {
+   "before": "To ",
+   "answer": "lobby",
+   "after": " means to try to persuade politicians, often in private."
+  },
+  {
+   "before": "According to the BBC, Sara Duterte is the ",
+   "answer": "frontrunner",
+   "after": " for the presidential election in twenty twenty-eight."
+  },
+  {
+   "before": "The Bank of Japan is the country's ",
+   "answer": "central bank",
+   "after": "."
+  },
+  {
+   "before": "When ",
+   "answer": "inflation",
+   "after": " is high, prices go up and your money buys less."
+  },
+  {
+   "before": "A ",
+   "answer": "heatwave",
+   "after": " is a period of several days with unusually hot weather."
+  },
+  {
+   "before": "Gerwyn Price was the third ",
+   "answer": "seed",
+   "after": " at the World Darts Championship."
+  },
+  {
+   "before": "Raymond Smith's win over Price was a huge ",
+   "answer": "upset",
+   "after": " at Alexandra Palace."
+  }
+ ],
+ "wordBank": [
+  "seed",
+  "heatwave",
+  "central bank",
+  "inflation",
+  "frontrunner",
+  "upset",
+  "impeachment",
+  "lobby"
+ ]
+}

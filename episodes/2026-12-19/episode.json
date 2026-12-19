@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-19",
+ "dateLabel": "Saturday 19 December 2026",
+ "title": "World Breaking News – 19 December",
+ "storeKey": "wbn20261219",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "troops",
+   "n": "News 1",
+   "t": "Trump links US troops in South Korea to trade"
+  },
+  {
+   "id": "shopping",
+   "n": "News 2",
+   "t": "Shops hope for a late Christmas shopping surge"
+  },
+  {
+   "id": "elnino",
+   "n": "News 3",
+   "t": "El Niño brings floods and drought"
+  },
+  {
+   "id": "dunesday",
+   "n": "News 4",
+   "t": "Dunesday: two blockbusters, one day"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to pull out"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "troops",
+   "type": "noun",
+   "definition": "soldiers who serve their country",
+   "french": "les troupes, les soldats",
+   "example": "The president said he could pull the troops out of the country.",
+   "match": "\\btroops?\\b"
+  },
+  {
+   "word": "trade deficit",
+   "type": "noun",
+   "definition": "when a country buys more from another country than it sells",
+   "french": "le déficit commercial",
+   "example": "The country wants to reduce its trade deficit.",
+   "match": "\\btrade deficit\\b"
+  },
+  {
+   "word": "negotiating tactic",
+   "type": "noun",
+   "definition": "a method used in a discussion to get a better deal",
+   "french": "une tactique de négociation",
+   "example": "Saying no at first can be a negotiating tactic.",
+   "match": "\\bnegotiating tactics?\\b"
+  },
+  {
+   "word": "financial burden",
+   "type": "noun",
+   "definition": "a heavy cost that someone has to pay",
+   "french": "le fardeau financier",
+   "example": "Rent is a big financial burden for many students.",
+   "match": "\\bfinancial burdens?\\b"
+  },
+  {
+   "word": "surge",
+   "type": "noun",
+   "definition": "a sudden and strong increase",
+   "french": "une hausse soudaine, un afflux",
+   "example": "Shops hope for a surge of customers before Christmas.",
+   "match": "\\bsurges?\\b"
+  },
+  {
+   "word": "demand",
+   "type": "noun",
+   "definition": "the wish of customers to buy something",
+   "french": "la demande",
+   "example": "There is high demand for the new video game.",
+   "match": "\\bdemand\\b"
+  },
+  {
+   "word": "discount",
+   "type": "noun",
+   "definition": "a lower price for a short time",
+   "french": "une réduction, un rabais",
+   "example": "I bought these shoes with a ten percent discount.",
+   "match": "\\bdiscounts?\\b"
+  },
+  {
+   "word": "cost of living",
+   "type": "noun",
+   "definition": "the money people need for basic things like food, bills and rent",
+   "french": "le coût de la vie",
+   "example": "The cost of living is high in big cities.",
+   "match": "\\bcost of living\\b"
+  },
+  {
+   "word": "retailer",
+   "type": "noun",
+   "definition": "a business that sells goods to the public",
+   "french": "un détaillant, un commerçant",
+   "example": "The retailer opened late on Saturday.",
+   "match": "\\bretail(?:ers?)?\\b"
+  },
+  {
+   "word": "drought",
+   "type": "noun",
+   "definition": "a long period with very little rain",
+   "french": "la sécheresse",
+   "example": "The drought is hurting farmers.",
+   "match": "\\bdroughts?\\b"
+  },
+  {
+   "word": "landslide",
+   "type": "noun",
+   "definition": "earth and rocks sliding down a hill",
+   "french": "un glissement de terrain",
+   "example": "A landslide closed the mountain road.",
+   "match": "\\blandslides?\\b"
+  },
+  {
+   "word": "flood",
+   "type": "noun",
+   "definition": "a large amount of water covering land that is usually dry",
+   "french": "une inondation",
+   "example": "The flood forced many families to leave their homes.",
+   "match": "\\bfloods?\\b"
+  },
+  {
+   "word": "blockbuster",
+   "type": "noun",
+   "definition": "a very popular film that earns a lot of money",
+   "french": "un film à gros succès",
+   "example": "We watched a new blockbuster on Friday night.",
+   "match": "\\bblockbusters?\\b"
+  },
+  {
+   "word": "box office",
+   "type": "noun",
+   "definition": "the money that cinemas earn from ticket sales",
+   "french": "le box-office, les recettes",
+   "example": "The film was number one at the box office.",
+   "match": "\\bbox office\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "troops",
+   "category": "Politics · World",
+   "headline": "Trump warns Seoul over US troops",
+   "figure": "Next year",
+   "figureLabel": "when Trump says he may meet Kim Jong-un",
+   "summary": "Donald Trump met South Korea's president Lee Jae Myung. He warned that he would pull American troops out unless Seoul reduces the trade deficit and takes more of the financial burden. He also said he plans to meet Kim Jong-un sometime next year.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+    }
+   ]
+  },
+  {
+   "section": "shopping",
+   "category": "Economy · Society",
+   "headline": "Shops need a late Christmas rush",
+   "figure": "0.3%",
+   "figureLabel": "rise in shop sales volumes in November",
+   "summary": "The Scottish Retail Consortium says a late Christmas shopping surge is essential because the cost of living crisis hit trading. Sales volumes rose zero point three percent in November, helped by demand for Grand Theft Auto six and Black Friday discounts.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy"
+    }
+   ]
+  },
+  {
+   "section": "elnino",
+   "category": "Environment · World",
+   "headline": "El Niño causes floods and drought",
+   "figure": "65%",
+   "figureLabel": "of Fiji's monitored water sources at critical levels",
+   "summary": "A strong El Niño is causing floods and a landslide in Latin America, with deaths in Peru and Ecuador. In Fiji, a severe drought has led the government to extend its state of disaster.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+    }
+   ]
+  },
+  {
+   "section": "dunesday",
+   "category": "Culture · Film",
+   "headline": "Dunesday: Avengers and Dune share a date",
+   "figure": "24 of 25",
+   "figureLabel": "screens at one New York cinema showing the two films",
+   "summary": "Avengers: Doomsday and Dune: Part Three came out on the same day in the United States, and fans called it Dunesday. At one New York cinema, twenty-four of twenty-five screens showed one of the two films.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Where did Donald Trump meet South Korea's president?",
+   "options": [
+    "At his Mar-a-Lago estate",
+    "In Seoul",
+    "In Tokyo"
+   ],
+   "answer": 0,
+   "explanation": "The two presidents met at Trump's Mar-a-Lago estate."
+  },
+  {
+   "question": "True or False: Shop sales volumes rose by zero point three percent in November.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "Sales volumes rose zero point three percent from the previous month, helped by Grand Theft Auto six and Black Friday discounts."
+  },
+  {
+   "question": "What share of Fiji's monitored water sources is at critical levels?",
+   "options": [
+    "More than fifteen percent",
+    "More than sixty-five percent",
+    "More than ninety-five percent"
+   ],
+   "answer": 1,
+   "explanation": "More than sixty-five percent of the monitored water sources are at critical levels."
+  },
+  {
+   "question": "How many of the twenty-five screens at the AMC Empire showed one of the two big films?",
+   "options": [
+    "Twelve",
+    "Twenty-four",
+    "Twenty-five"
+   ],
+   "answer": 1,
+   "explanation": "Twenty-four screens showed Avengers: Doomsday or Dune: Part Three. One screen showed The Hunger Games."
+  },
+  {
+   "question": "True or False: El Niño is not a natural event.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "El Niño happens naturally every few years, when the eastern Pacific becomes warmer."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "The American president said he would pull the",
+   "answer": "troops",
+   "after": "out of South Korea."
+  },
+  {
+   "before": "A heavy cost that someone must pay is called a",
+   "answer": "financial burden",
+   "after": "."
+  },
+  {
+   "before": "Shops hope for a late Christmas shopping",
+   "answer": "surge",
+   "after": "this weekend."
+  },
+  {
+   "before": "There was huge",
+   "answer": "demand",
+   "after": "for the new video game."
+  },
+  {
+   "before": "A",
+   "answer": "discount",
+   "after": "is a lower price for a short time."
+  },
+  {
+   "before": "Fiji has a severe",
+   "answer": "drought",
+   "after": "and its water supplies are under threat."
+  },
+  {
+   "before": "In Peru, a",
+   "answer": "landslide",
+   "after": "buried houses in the Andes."
+  },
+  {
+   "before": "Avengers: Doomsday is a big",
+   "answer": "blockbuster",
+   "after": "that earns a lot of money."
+  }
+ ],
+ "wordBank": [
+  "demand",
+  "landslide",
+  "surge",
+  "financial burden",
+  "blockbuster",
+  "troops",
+  "drought",
+  "discount"
+ ]
+}

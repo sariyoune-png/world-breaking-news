@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-20",
+ "dateLabel": "Sunday 20 December 2026",
+ "title": "World Breaking News – 20 December",
+ "storeKey": "wbn20261220",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "israel",
+   "n": "News 1",
+   "t": "Protests in Tel Aviv"
+  },
+  {
+   "id": "hacking",
+   "n": "News 2",
+   "t": "A wave of cyber-attacks"
+  },
+  {
+   "id": "shrew",
+   "n": "News 3",
+   "t": "A tiny new mammal and a supermoon"
+  },
+  {
+   "id": "boxing",
+   "n": "News 4",
+   "t": "Haney and Cacace win big fights"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to take to the streets"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "protest",
+   "type": "noun/verb",
+   "definition": "to show in public that you disagree with something",
+   "french": "manifestation / protester",
+   "example": "Thousands of people came to protest in the city centre.",
+   "match": "\\bprotest(?:s|ed|ers|ing)?\\b"
+  },
+  {
+   "word": "surrender",
+   "type": "verb",
+   "definition": "to give up and stop fighting",
+   "french": "se rendre / céder",
+   "example": "The team did not surrender, even when they were losing.",
+   "match": "\\bsurrender(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "opposition",
+   "type": "noun",
+   "definition": "the politicians who are against the government",
+   "french": "opposition",
+   "example": "The opposition voted against the new law.",
+   "match": "\\bopposition\\b"
+  },
+  {
+   "word": "cabinet",
+   "type": "noun",
+   "definition": "the group of senior ministers who run a government",
+   "french": "conseil des ministres",
+   "example": "The cabinet meets every Sunday.",
+   "match": "\\bcabinet\\b"
+  },
+  {
+   "word": "cyber-attack",
+   "type": "noun",
+   "definition": "an attack where criminals use computers to break into other computers",
+   "french": "cyberattaque",
+   "example": "The company lost data in a cyber-attack.",
+   "match": "\\bcyber-attacks?\\b"
+  },
+  {
+   "word": "hackers",
+   "type": "noun",
+   "definition": "people who break into computer systems",
+   "french": "pirates informatiques",
+   "example": "Hackers stole thousands of email addresses.",
+   "match": "\\bhackers?\\b"
+  },
+  {
+   "word": "data",
+   "type": "noun",
+   "definition": "information, for example names, emails and addresses",
+   "french": "données",
+   "example": "Never share your personal data with strangers.",
+   "match": "\\bdata\\b"
+  },
+  {
+   "word": "reverse",
+   "type": "verb",
+   "definition": "to cancel something and go back to the situation before",
+   "french": "annuler / inverser",
+   "example": "The bank can reverse a wrong payment.",
+   "match": "\\breverse[sd]?\\b"
+  },
+  {
+   "word": "shrew",
+   "type": "noun",
+   "definition": "a very small mammal that looks like a mouse",
+   "french": "musaraigne",
+   "example": "A shrew is smaller than your hand.",
+   "match": "\\bshrews?\\b"
+  },
+  {
+   "word": "thrive",
+   "type": "verb",
+   "definition": "to do very well and grow strong",
+   "french": "prospérer / s'épanouir",
+   "example": "Plants thrive in warm and sunny places.",
+   "match": "\\bthriv(?:e|es|ed|ing)\\b"
+  },
+  {
+   "word": "supermoon",
+   "type": "noun",
+   "definition": "a full moon that is near the closest part of its orbit around Earth",
+   "french": "super lune",
+   "example": "The supermoon looked big and bright in the sky.",
+   "match": "\\bsupermoons?\\b"
+  },
+  {
+   "word": "unanimous",
+   "type": "adjective",
+   "definition": "agreed by everyone, with no different opinion",
+   "french": "unanime",
+   "example": "The vote was unanimous.",
+   "match": "\\bunanimous\\b"
+  },
+  {
+   "word": "retain",
+   "type": "verb",
+   "definition": "to keep something that you already have",
+   "french": "conserver",
+   "example": "The champion wants to retain her title.",
+   "match": "\\bretain(?:s|ed|ing)?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "israel",
+   "category": "Politics · Middle East",
+   "headline": "Tel Aviv protests turn violent",
+   "figure": "Gadi Eisenkot",
+   "figureLabel": "Israel's new prime minister, in office since earlier this month",
+   "summary": "Thousands of people protested in Tel Aviv after a call from former prime minister Benjamin Netanyahu. Some protests turned violent. Prime Minister Gadi Eisenkot said his government will not surrender to violence.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    }
+   ]
+  },
+  {
+   "section": "hacking",
+   "category": "Economy · Society",
+   "headline": "Cyber-attacks hit brands and governments",
+   "figure": "39.2 million",
+   "figureLabel": "rupees taken in an Indian bank cyber-attack, later recovered",
+   "summary": "A BBC report says there has been an explosion in hacking in the last two months. Australia's Home Affairs department was one target. The Guardian explains that organisations may keep your data for many years.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack"
+    }
+   ]
+  },
+  {
+   "section": "shrew",
+   "category": "Science · Nature",
+   "headline": "Scientists find a tiny new shrew",
+   "figure": "5 g",
+   "figureLabel": "the new shrew weighs less than five grams",
+   "summary": "Scientists found the first new US land mammal in more than eighty years. It is a tiny shrew living in the mountains of Colorado. Meanwhile, the closest full moon in eight years will light the sky before Christmas.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+    }
+   ]
+  },
+  {
+   "section": "boxing",
+   "category": "Sport · Boxing",
+   "headline": "Haney and Cacace target bigger fights",
+   "figure": "119 - 108",
+   "figureLabel": "one judge's score for Haney against Paro",
+   "summary": "Devin Haney beat Liam Paro by unanimous decision and called out Ryan Garcia. In Belfast, Anthony Cacace retained his WBA super-featherweight title against Nick Ball. He now wants to fight O'Shaquie Foster.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Who called for the protests in Tel Aviv?",
+   "options": [
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "Devin Haney"
+   ],
+   "answer": 1,
+   "explanation": "The former prime minister, Benjamin Netanyahu, called for the protests against the new government."
+  },
+  {
+   "question": "True or false: The protests in Tel Aviv stayed completely peaceful.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False. The protests turned violent and some police officers were hurt."
+  },
+  {
+   "question": "How much does the new Colorado shrew weigh?",
+   "options": [
+    "Less than five grams",
+    "About one kilogram",
+    "About half a kilogram"
+   ],
+   "answer": 0,
+   "explanation": "The tiny shrew is seventy-six millimetres long and weighs less than five grams."
+  },
+  {
+   "question": "What does a unanimous decision mean in boxing?",
+   "options": [
+    "The fight ends in a draw",
+    "All three judges choose the same winner"
+   ],
+   "answer": 1,
+   "explanation": "Unanimous means everyone agrees. All three judges chose Devin Haney."
+  },
+  {
+   "question": "True or false: Anthony Cacace lost his title to Nick Ball.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False. Cacace beat Ball and retained the WBA super-featherweight title."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "The prime minister said, 'We will not ",
+   "answer": "surrender",
+   "after": " to violence.'"
+  },
+  {
+   "before": "The ",
+   "answer": "opposition",
+   "after": " is the group of politicians who are against the government."
+  },
+  {
+   "before": "The ministers met at a ",
+   "answer": "cabinet",
+   "after": " meeting on Sunday."
+  },
+  {
+   "before": "A ",
+   "answer": "cyber-attack",
+   "after": " is when criminals use computers to break into other computers."
+  },
+  {
+   "before": "Some companies keep your personal ",
+   "answer": "data",
+   "after": " for many years."
+  },
+  {
+   "before": "A ",
+   "answer": "shrew",
+   "after": " is a very small mammal that looks like a mouse."
+  },
+  {
+   "before": "The last full moon of the year will be a ",
+   "answer": "supermoon",
+   "after": "."
+  },
+  {
+   "before": "All three judges chose Haney, so it was a ",
+   "answer": "unanimous",
+   "after": " decision."
+  }
+ ],
+ "wordBank": [
+  "data",
+  "cyber-attack",
+  "opposition",
+  "supermoon",
+  "surrender",
+  "unanimous",
+  "cabinet",
+  "shrew"
+ ]
+}

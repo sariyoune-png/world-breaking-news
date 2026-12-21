@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-21",
+ "dateLabel": "Monday 21 December 2026",
+ "title": "World Breaking News – 21 December",
+ "storeKey": "wbn20261221",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "chips",
+   "n": "News 1",
+   "t": "China warns the US over chip rules"
+  },
+  {
+   "id": "homeless",
+   "n": "News 2",
+   "t": "Britain and the promise to help rough sleepers"
+  },
+  {
+   "id": "plastic",
+   "n": "News 3",
+   "t": "Recyclable plastic from carbon dioxide"
+  },
+  {
+   "id": "valli",
+   "n": "News 4",
+   "t": "Frankie Valli, voice of the Four Seasons, dies"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to crack down on"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "export",
+   "type": "noun",
+   "definition": "A product that one country sells to another country.",
+   "french": "exportation",
+   "example": "Cars are an important export for many countries.",
+   "match": "\\bexports?\\b"
+  },
+  {
+   "word": "smuggle",
+   "type": "verb",
+   "definition": "To move goods secretly and against the law.",
+   "french": "faire de la contrebande",
+   "example": "The police caught a man trying to smuggle phones.",
+   "match": "\\bsmuggl(?:e|es|ed|ing)\\b"
+  },
+  {
+   "word": "bill",
+   "type": "noun",
+   "definition": "A plan for a new law.",
+   "french": "projet de loi",
+   "example": "The parliament will vote on the bill next week.",
+   "match": "\\bbills?\\b"
+  },
+  {
+   "word": "lawmaker",
+   "type": "noun",
+   "definition": "A person who helps to make laws.",
+   "french": "législateur, parlementaire",
+   "example": "Lawmakers meet in the capital city.",
+   "match": "\\blawmakers?\\b"
+  },
+  {
+   "word": "ally",
+   "type": "noun",
+   "definition": "A friendly country or person that helps you.",
+   "french": "allié",
+   "example": "Morocco and France are old allies.",
+   "match": "\\b(?:allies|ally)\\b"
+  },
+  {
+   "word": "pledge",
+   "type": "noun",
+   "definition": "A strong promise.",
+   "french": "promesse, engagement",
+   "example": "The mayor made a pledge to build more homes.",
+   "match": "\\bpledg(?:e|es|ed|ing)\\b"
+  },
+  {
+   "word": "rough sleeper",
+   "type": "noun",
+   "definition": "A person who sleeps outside because they have no home.",
+   "french": "personne sans abri",
+   "example": "A rough sleeper needs a warm place in winter.",
+   "match": "\\brough sleepers?\\b"
+  },
+  {
+   "word": "food bank",
+   "type": "noun",
+   "definition": "A place that gives free food to people who cannot afford enough.",
+   "french": "banque alimentaire",
+   "example": "The food bank is busy before Christmas.",
+   "match": "\\bfood banks?\\b"
+  },
+  {
+   "word": "uphill struggle",
+   "type": "noun phrase",
+   "definition": "A task that is very difficult.",
+   "french": "lutte difficile, combat de longue haleine",
+   "example": "Learning a new language can be an uphill struggle.",
+   "match": "\\buphill struggle\\b"
+  },
+  {
+   "word": "recyclable",
+   "type": "adjective",
+   "definition": "Able to be used again to make new things.",
+   "french": "recyclable",
+   "example": "Glass bottles are recyclable.",
+   "match": "\\brecyclable\\b"
+  },
+  {
+   "word": "carbon dioxide",
+   "type": "noun",
+   "definition": "A gas in the air that comes from burning fuel.",
+   "french": "dioxyde de carbone",
+   "example": "Cars release carbon dioxide into the air.",
+   "match": "\\bcarbon dioxide\\b"
+  },
+  {
+   "word": "catalyst",
+   "type": "noun",
+   "definition": "A substance that helps a chemical reaction happen faster.",
+   "french": "catalyseur",
+   "example": "The scientist added a catalyst to the mixture.",
+   "match": "\\bcatalysts?\\b"
+  },
+  {
+   "word": "frontman",
+   "type": "noun",
+   "definition": "The lead singer who stands at the front of a band.",
+   "french": "chanteur principal, leader du groupe",
+   "example": "The frontman of the band waved to the crowd.",
+   "match": "\\bfrontman\\b"
+  },
+  {
+   "word": "solo",
+   "type": "adjective",
+   "definition": "Done by one person alone, without a group.",
+   "french": "en solo",
+   "example": "She started a solo career after leaving the band.",
+   "match": "\\bsolo\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "chips",
+   "category": "Politics · World",
+   "headline": "China warns US over AI chip rules",
+   "figure": "Monday",
+   "figureLabel": "The day the US House is expected to look at the chip export bill",
+   "summary": "China says it will take measures against American laws that restrict A I chip exports. The US Senate passed a bill that would give Congress power over advanced chip exports. The House of Representatives is expected to look at it today.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+    }
+   ]
+  },
+  {
+   "section": "homeless",
+   "category": "Society · UK",
+   "headline": "Burnham says homeless pledge continues after Christmas",
+   "figure": "6,000",
+   "figureLabel": "Rough sleepers who got at least one offer of help by the end of November",
+   "summary": "Prime Minister Andy Burnham says his pledge to tackle homelessness is not just for Christmas. New data shows almost six thousand rough sleepers received an offer of help, out of more than nine thousand in September. Food banks and charities are also very busy at this time of year.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o"
+    }
+   ]
+  },
+  {
+   "section": "plastic",
+   "category": "Science · Environment",
+   "headline": "Japanese chemists make plastic from carbon dioxide",
+   "figure": "2 problems",
+   "figureLabel": "Environmental challenges tackled in one go, according to The Guardian",
+   "summary": "Chemists in Japan found a way to make recyclable plastic using carbon dioxide. They do it at room temperature, under normal air pressure and without a catalyst. It is a scientific result, not yet a product in the shops.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo"
+    }
+   ]
+  },
+  {
+   "section": "valli",
+   "category": "Culture · Music",
+   "headline": "Frankie Valli dies aged ninety-two",
+   "figure": "92",
+   "figureLabel": "Age of Frankie Valli when he died",
+   "summary": "American singer Frankie Valli, the frontman of the Four Seasons, has died aged ninety-two. He was known for hits like Oh What a Night and Can't Take My Eyes Off You. He also had a successful solo career.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "True or false: Members of Congress asked Jensen Huang whether he knew chips were being smuggled into China.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "Yes. The BBC says Huang was questioned by Congress about whether he knew chips were being smuggled into China."
+  },
+  {
+   "question": "What would the new American bill do?",
+   "options": [
+    "Lower the price of chips",
+    "Give Congress power over advanced chip exports",
+    "Ban all phones"
+   ],
+   "answer": 1,
+   "explanation": "The bill would give Congress power over exports of advanced chips and add rules to track chips."
+  },
+  {
+   "question": "How many rough sleepers had received at least one offer of help by the end of November?",
+   "options": [
+    "Three hundred",
+    "More than nine thousand",
+    "Almost six thousand"
+   ],
+   "answer": 2,
+   "explanation": "Almost six thousand rough sleepers had received at least one offer of help by the end of November."
+  },
+  {
+   "question": "What do chemists in Japan use as an ingredient for recyclable plastic?",
+   "options": [
+    "Sand",
+    "Carbon dioxide",
+    "Wood"
+   ],
+   "answer": 1,
+   "explanation": "They use carbon dioxide, and they do it at room temperature without a catalyst."
+  },
+  {
+   "question": "True or false: Frankie Valli died at the age of eighty-six.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False. Frankie Valli died aged ninety-two, according to the BBC and The Guardian."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "A product that one country sells to another country is an ",
+   "answer": "export",
+   "after": "."
+  },
+  {
+   "before": "A ",
+   "answer": "bill",
+   "after": " is a plan for a new law."
+  },
+  {
+   "before": "A strong promise is called a ",
+   "answer": "pledge",
+   "after": "."
+  },
+  {
+   "before": "A person who sleeps outside at night is a ",
+   "answer": "rough sleeper",
+   "after": "."
+  },
+  {
+   "before": "Plastic that can be used again is ",
+   "answer": "recyclable",
+   "after": "."
+  },
+  {
+   "before": "A ",
+   "answer": "catalyst",
+   "after": " is a substance that helps a chemical reaction happen faster."
+  },
+  {
+   "before": "The ",
+   "answer": "frontman",
+   "after": " is the lead singer at the front of a band."
+  },
+  {
+   "before": "After the band, Frankie Valli had a successful ",
+   "answer": "solo",
+   "after": " career."
+  }
+ ],
+ "wordBank": [
+  "pledge",
+  "recyclable",
+  "bill",
+  "frontman",
+  "solo",
+  "rough sleeper",
+  "export",
+  "catalyst"
+ ]
+}

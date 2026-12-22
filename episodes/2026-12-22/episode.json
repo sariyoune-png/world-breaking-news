@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-22",
+ "dateLabel": "Tuesday 22 December 2026",
+ "title": "World Breaking News – 22 December",
+ "storeKey": "wbn20261222",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "israel",
+   "n": "News 1",
+   "t": "Eisenkot flies to meet Trump"
+  },
+  {
+   "id": "shares",
+   "n": "News 2",
+   "t": "SpaceX gives shares to children"
+  },
+  {
+   "id": "rocket",
+   "n": "News 3",
+   "t": "SpaceX catches its rocket booster"
+  },
+  {
+   "id": "patriots",
+   "n": "News 4",
+   "t": "Patriots stun Chiefs at the end"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to set the tone"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "diplomacy",
+   "type": "noun",
+   "definition": "talking and working with other countries to solve problems",
+   "french": "la diplomatie",
+   "example": "Diplomacy can stop a small problem from becoming a big one.",
+   "match": "\\bdiplomacy\\b"
+  },
+  {
+   "word": "agenda",
+   "type": "noun",
+   "definition": "the list of subjects that people plan to discuss",
+   "french": "l'ordre du jour",
+   "example": "Money is the first item on the agenda.",
+   "match": "\\bagenda\\b"
+  },
+  {
+   "word": "consensus",
+   "type": "noun",
+   "definition": "a general agreement between many people",
+   "french": "le consensus",
+   "example": "There is a consensus that we need better roads.",
+   "match": "\\bconsensus\\b"
+  },
+  {
+   "word": "domestic",
+   "type": "adjective",
+   "definition": "inside one country, not international",
+   "french": "intérieur, national",
+   "example": "The minister talked about domestic politics.",
+   "match": "\\bdomestic\\b"
+  },
+  {
+   "word": "share",
+   "type": "noun",
+   "definition": "a small part of a company that you can own",
+   "french": "une action",
+   "example": "She bought one share of the company.",
+   "match": "\\bshares?\\b"
+  },
+  {
+   "word": "account",
+   "type": "noun",
+   "definition": "a place at a bank where money is kept",
+   "french": "un compte",
+   "example": "He opened a savings account for his son.",
+   "match": "\\baccounts?\\b"
+  },
+  {
+   "word": "booster",
+   "type": "noun",
+   "definition": "the powerful first part of a rocket",
+   "french": "un propulseur",
+   "example": "The booster came back to Earth after the launch.",
+   "match": "\\bboosters?\\b"
+  },
+  {
+   "word": "propellant",
+   "type": "noun",
+   "definition": "the fuel that makes a rocket fly",
+   "french": "un propergol (carburant de fusée)",
+   "example": "The team found a propellant leak.",
+   "match": "\\bpropellant\\b"
+  },
+  {
+   "word": "recycle",
+   "type": "verb",
+   "definition": "to use something again",
+   "french": "recycler",
+   "example": "We recycle paper and plastic at home.",
+   "match": "\\brecycl(?:e|es|ed|ing)\\b"
+  },
+  {
+   "word": "meteor shower",
+   "type": "noun",
+   "definition": "many bright lines of light made by space rocks burning in the sky",
+   "french": "une pluie de météores",
+   "example": "We watched the meteor shower from the roof.",
+   "match": "\\bmeteor showers?\\b"
+  },
+  {
+   "word": "touchdown",
+   "type": "noun",
+   "definition": "a score in American football, worth six points",
+   "french": "un touchdown (essai)",
+   "example": "The team scored a touchdown in the last minute.",
+   "match": "\\btouchdowns?\\b"
+  },
+  {
+   "word": "field goal",
+   "type": "noun",
+   "definition": "a kick between two posts in American football, worth three points",
+   "french": "un coup de pied de placement (football américain)",
+   "example": "He kicked a field goal to get three points.",
+   "match": "\\bfield goals?\\b"
+  },
+  {
+   "word": "quarterback",
+   "type": "noun",
+   "definition": "the player who leads the attack in American football",
+   "french": "le quarterback (meneur de jeu)",
+   "example": "The quarterback threw the ball to his teammate.",
+   "match": "\\bquarterbacks?\\b"
+  },
+  {
+   "word": "meagre",
+   "type": "adjective",
+   "definition": "very small in amount",
+   "french": "maigre, très faible",
+   "example": "He received a meagre salary for his work.",
+   "match": "\\bmeagre\\b"
+  },
+  {
+   "word": "bolster",
+   "type": "verb",
+   "definition": "to make something stronger",
+   "french": "renforcer",
+   "example": "Good results bolster the team's confidence.",
+   "match": "\\bbolster(?:s|ed|ing)?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "israel",
+   "category": "Politics · Middle East",
+   "headline": "Eisenkot to meet Trump in Florida",
+   "figure": "First meeting",
+   "figureLabel": "the first time Eisenkot meets Trump as prime minister",
+   "summary": "Israel's new prime minister, Eisenkot, is flying to Florida to meet Donald Trump. Iran is high on the agenda, and the trip will set the tone of their relationship. Al Jazeera also reports rising attacks in Gaza before the talks.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends"
+    }
+   ]
+  },
+  {
+   "section": "shares",
+   "category": "Economy · United States",
+   "headline": "SpaceX gives shares to children's accounts",
+   "figure": "$13 billion",
+   "figureLabel": "now in Trump Accounts for children, according to the BBC",
+   "summary": "SpaceX and Elon Musk are giving shares to millions of Trump Accounts for children under eighteen. Each account gets one share from the company and one from Musk. The BBC says about thirteen billion dollars is now in these accounts.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+    }
+   ]
+  },
+  {
+   "section": "rocket",
+   "category": "Science · Space",
+   "headline": "SpaceX catches its Super Heavy booster",
+   "figure": "Double catch",
+   "figureLabel": "the goal SpaceX hopes to reach with booster and Starship",
+   "summary": "SpaceX launched a Starship rocket and caught the Super Heavy booster on its return. The company now hopes to catch both parts, which could make launches cheaper. The sky also offers the Ursid meteor shower and a Christmas Eve supermoon.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video"
+    }
+   ]
+  },
+  {
+   "section": "patriots",
+   "category": "Sport · American football",
+   "headline": "Patriots stun Chiefs with late touchdown",
+   "figure": "23 - 20",
+   "figureLabel": "final score, Patriots against Chiefs",
+   "summary": "The New England Patriots beat the Kansas City Chiefs twenty-three to twenty on Monday night. They scored a late touchdown after a surprising field goal choice by Mike Vrabel. The win bolsters their playoff hopes.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Where is the new Israeli prime minister flying to meet Donald Trump?",
+   "options": [
+    "Tehran",
+    "Florida",
+    "Paris"
+   ],
+   "answer": 1,
+   "explanation": "The BBC says Eisenkot flies to Florida to meet Trump for the first time."
+  },
+  {
+   "question": "True or False: SpaceX said it would give one share to each Trump Account, and Elon Musk would match it.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "NPR reports that SpaceX would donate one share and Musk would match it with another."
+  },
+  {
+   "question": "Why was the first SpaceX launch attempt called off on Sunday?",
+   "options": [
+    "Bad weather",
+    "A strike by workers",
+    "Propellant leaks at the launchpad"
+   ],
+   "answer": 2,
+   "explanation": "The BBC says the launch was called off on Sunday because of propellant leaks at the launchpad."
+  },
+  {
+   "question": "What was the final score of the game between the Patriots and the Chiefs?",
+   "options": [
+    "Chiefs 23, Patriots 20",
+    "Patriots 23, Chiefs 20",
+    "Patriots 20, Chiefs 20"
+   ],
+   "answer": 1,
+   "explanation": "The New England Patriots beat the Kansas City Chiefs twenty-three to twenty."
+  },
+  {
+   "question": "True or False: December's Cold Moon will be the closest full Moon to Earth in 2026.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "The BBC says the Christmas Eve supermoon will be the closest full Moon to Earth in twenty twenty-six."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "Iran is high on the ",
+   "answer": "agenda",
+   "after": " when Eisenkot meets Trump."
+  },
+  {
+   "before": "A ",
+   "answer": "share",
+   "after": " is a small part of a company."
+  },
+  {
+   "before": "The ",
+   "answer": "booster",
+   "after": " is the powerful first part of a rocket."
+  },
+  {
+   "before": "To ",
+   "answer": "recycle",
+   "after": " means to use something again."
+  },
+  {
+   "before": "A ",
+   "answer": "touchdown",
+   "after": " is worth six points in American football."
+  },
+  {
+   "before": "The Guardian says Mahomes had a ",
+   "answer": "meagre",
+   "after": " one hundred and nine yards."
+  },
+  {
+   "before": "Talking and working with other countries to solve problems is called ",
+   "answer": "diplomacy",
+   "after": "."
+  },
+  {
+   "before": "A ",
+   "answer": "consensus",
+   "after": " is a general agreement between many people."
+  }
+ ],
+ "wordBank": [
+  "agenda",
+  "recycle",
+  "share",
+  "meagre",
+  "touchdown",
+  "booster",
+  "consensus",
+  "diplomacy"
+ ]
+}

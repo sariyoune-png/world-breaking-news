@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-23",
+ "dateLabel": "Wednesday 23 December 2026",
+ "title": "World Breaking News – 23 December",
+ "storeKey": "wbn20261223",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "serbia",
+   "n": "News 1",
+   "t": "Serbia's students choose a candidate for prime minister"
+  },
+  {
+   "id": "tariffs",
+   "n": "News 2",
+   "t": "EU and UK pause taxes on electric cars"
+  },
+  {
+   "id": "mistletoe",
+   "n": "News 3",
+   "t": "Mistletoe wins a world record for its genome"
+  },
+  {
+   "id": "eastwood",
+   "n": "News 4",
+   "t": "Clint Eastwood dies at ninety-six"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to edge out"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "prime minister",
+   "type": "noun",
+   "definition": "the leader of a government",
+   "french": "Premier ministre",
+   "example": "The prime minister meets other leaders this week.",
+   "match": "\\bprime ministers?\\b"
+  },
+  {
+   "word": "landslide",
+   "type": "noun",
+   "definition": "a win by a very large number of votes",
+   "french": "victoire écrasante",
+   "example": "The party won the election in a landslide.",
+   "match": "\\blandslides?\\b"
+  },
+  {
+   "word": "nomination",
+   "type": "noun",
+   "definition": "the suggestion of a person for an important job",
+   "french": "nomination, candidature",
+   "example": "His nomination surprised many people.",
+   "match": "\\bnominations?\\b"
+  },
+  {
+   "word": "governor",
+   "type": "noun",
+   "definition": "the person in charge of a central bank or a region",
+   "french": "gouverneur",
+   "example": "The governor of the bank spoke on television.",
+   "match": "\\bgovernors?\\b"
+  },
+  {
+   "word": "aftermath",
+   "type": "noun",
+   "definition": "the difficult time after a bad event",
+   "french": "suites, conséquences",
+   "example": "The town is dealing with the aftermath of the storm.",
+   "match": "\\baftermath\\b"
+  },
+  {
+   "word": "tariff",
+   "type": "noun",
+   "definition": "a tax on goods that cross a border",
+   "french": "droit de douane",
+   "example": "A tariff can make imported cars more expensive.",
+   "match": "\\btariffs?\\b"
+  },
+  {
+   "word": "suspend",
+   "type": "verb",
+   "definition": "to stop something for some time",
+   "french": "suspendre",
+   "example": "The school will suspend classes for a week.",
+   "match": "\\bsuspend(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "blanket",
+   "type": "adjective",
+   "definition": "covering everything, with no exceptions",
+   "french": "général, global",
+   "example": "The shop has a blanket rule: no pets.",
+   "match": "\\bblanket\\b"
+  },
+  {
+   "word": "genome",
+   "type": "noun",
+   "definition": "the complete set of genetic information in a living thing",
+   "french": "génome",
+   "example": "Scientists studied the genome of the plant.",
+   "match": "\\bgenomes?\\b"
+  },
+  {
+   "word": "assemble",
+   "type": "verb",
+   "definition": "to put parts together in the right order",
+   "french": "assembler",
+   "example": "Scientists assemble the DNA like a puzzle.",
+   "match": "\\bassembl(?:e|es|ed|ing)\\b"
+  },
+  {
+   "word": "parasite",
+   "type": "noun",
+   "definition": "a living thing that takes what it needs from another living thing",
+   "french": "parasite",
+   "example": "A parasite lives on another plant or animal.",
+   "match": "\\bparasit(?:e|es|ic)\\b"
+  },
+  {
+   "word": "ranch",
+   "type": "noun",
+   "definition": "a large farm for horses or cattle",
+   "french": "ranch",
+   "example": "He lives on a ranch in California.",
+   "match": "\\branch\\b"
+  },
+  {
+   "word": "western",
+   "type": "noun",
+   "definition": "a film about cowboys in the American Old West",
+   "french": "western",
+   "example": "My father loves an old western on Sunday.",
+   "match": "\\bwesterns?\\b"
+  },
+  {
+   "word": "tribute",
+   "type": "noun",
+   "definition": "a message or act that shows respect for a person",
+   "french": "hommage",
+   "example": "Fans left a tribute outside the theatre.",
+   "match": "\\btributes?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "serbia",
+   "category": "Politics · Serbia",
+   "headline": "Serbian students pick ex-central banker as PM",
+   "figure": "2 months",
+   "figureLabel": "Time since the students' election win",
+   "summary": "Serbia's student movement has nominated Dejan Šoškić, a former governor of the National Bank of Serbia, to be prime minister. The vote came nearly two months after the students' election win. The country is also dealing with the aftermath of a deadly factory blast.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+    }
+   ]
+  },
+  {
+   "section": "tariffs",
+   "category": "Economy · Europe",
+   "headline": "EU and UK delay electric car tariffs",
+   "figure": "10%",
+   "figureLabel": "Tariff on electric vehicles that is now delayed",
+   "summary": "The EU and the UK have agreed to suspend tariffs on each other's electric vehicle exports. A ten percent tariff was due to start on the first of January. The car industry says the two-year delay helps it face Chinese rivals.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+    }
+   ]
+  },
+  {
+   "section": "mistletoe",
+   "category": "Science · Nature",
+   "headline": "Mistletoe has the biggest genome ever assembled",
+   "figure": "94 billion",
+   "figureLabel": "Letters of DNA in the mistletoe genome",
+   "summary": "European mistletoe has the largest genome of any organism that scientists have sequenced and assembled. It has ninety-four billion DNA letters, about thirty times more than humans. It beats the South American lungfish, which has ninety-one billion.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+    }
+   ]
+  },
+  {
+   "section": "eastwood",
+   "category": "Culture · Cinema",
+   "headline": "Hollywood legend Clint Eastwood dies aged ninety-six",
+   "figure": "96",
+   "figureLabel": "Age of Clint Eastwood when he died",
+   "summary": "Clint Eastwood, actor and director, has died at ninety-six after a Hollywood career of more than eight decades. His family said he died on his ranch in Carmel, California. Stars such as Arnold Schwarzenegger are paying tribute.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Who did Serbia's student movement choose as its candidate for prime minister?",
+   "options": [
+    "A former central bank governor",
+    "A famous film actor",
+    "A football coach"
+   ],
+   "answer": 0,
+   "explanation": "The students chose Dejan Šoškić, a former governor of the National Bank of Serbia."
+  },
+  {
+   "question": "True or False: The ten percent tariff on electric vehicles will start on the first of January.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False. The EU and the UK agreed to suspend the tariff, so it is delayed."
+  },
+  {
+   "question": "How long is the delay for the electric vehicle tariffs?",
+   "options": [
+    "One year",
+    "Two years",
+    "Ten years"
+   ],
+   "answer": 1,
+   "explanation": "The European car industry welcomed a two-year delay."
+  },
+  {
+   "question": "The mistletoe genome is about how many times bigger than the human genome?",
+   "options": [
+    "Three times",
+    "Thirty times",
+    "Three hundred times"
+   ],
+   "answer": 1,
+   "explanation": "Ninety-four billion letters is about thirty times more than the three billion in the human genome."
+  },
+  {
+   "question": "Where did Clint Eastwood die, according to his family spokesperson?",
+   "options": [
+    "On his ranch in Carmel",
+    "In a hotel in Paris",
+    "In a hospital in London"
+   ],
+   "answer": 0,
+   "explanation": "Susie Arons said he died on his ranch in Carmel, California."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "The party won the election in a",
+   "answer": "landslide",
+   "after": ", with a very large number of votes."
+  },
+  {
+   "before": "A",
+   "answer": "tariff",
+   "after": "is a tax on goods that cross a border."
+  },
+  {
+   "before": "Scientists put the DNA letters in order to read the whole",
+   "answer": "genome",
+   "after": "of the plant."
+  },
+  {
+   "before": "Arnold Schwarzenegger wrote a",
+   "answer": "tribute",
+   "after": "to Clint Eastwood."
+  },
+  {
+   "before": "Clint Eastwood died on his",
+   "answer": "ranch",
+   "after": "in Carmel, California."
+  },
+  {
+   "before": "Rawhide was a television",
+   "answer": "western",
+   "after": "with cowboys and gunfighters."
+  },
+  {
+   "before": "The EU and the UK agreed to",
+   "answer": "suspend",
+   "after": "the tax for two years."
+  },
+  {
+   "before": "Dejan Šoškić used to be the",
+   "answer": "governor",
+   "after": "of the National Bank of Serbia."
+  }
+ ],
+ "wordBank": [
+  "suspend",
+  "landslide",
+  "genome",
+  "tribute",
+  "tariff",
+  "ranch",
+  "western",
+  "governor"
+ ]
+}

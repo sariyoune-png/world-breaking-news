@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 90
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     env:
       PYTHONUTF8: "1"
       GH_TOKEN: ${{ github.token }}
@@ -105,14 +105,26 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
-      - id: deploy
+      # GitHub sometimes needs some seconds before the uploaded website can be found (22 and 23 Dec 2026:
+      # "No artifacts named github-pages were found"). So: wait a little, try, and if it fails, try once more.
+      - name: Wait for the upload
         if: steps.day.outputs.new == 'true'
+        run: sleep 30
+      - id: deploy1
+        if: steps.day.outputs.new == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Wait before the second try
+        if: steps.day.outputs.new == 'true' && steps.deploy1.outcome == 'failure'
+        run: sleep 90
+      - id: deploy2
+        if: steps.day.outputs.new == 'true' && steps.deploy1.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
       - name: Tell the owner (issue = email)
         if: steps.day.outputs.new == 'true'
         env:
-          SITE: ${{ steps.deploy.outputs.page_url }}
+          SITE: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
           OWNER: ${{ github.repository_owner }}
           REPO_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |

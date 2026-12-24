@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-24",
+ "dateLabel": "Thursday 24 December 2026",
+ "title": "World Breaking News – 24 December",
+ "storeKey": "wbn20261224",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "ceasefire",
+   "n": "News 1",
+   "t": "A short Christmas ceasefire in Ukraine"
+  },
+  {
+   "id": "trade",
+   "n": "News 2",
+   "t": "The United States and China extend their trade truce"
+  },
+  {
+   "id": "moon",
+   "n": "News 3",
+   "t": "The biggest supermoon of the year"
+  },
+  {
+   "id": "tapes",
+   "n": "News 4",
+   "t": "The last cassette shop in the United Kingdom"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to light up"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "ceasefire",
+   "type": "noun",
+   "definition": "an agreement to stop fighting for a period of time",
+   "french": "cessez-le-feu",
+   "example": "The ceasefire lasts for forty-eight hours.",
+   "match": "\\bceasefires?\\b"
+  },
+  {
+   "word": "truce",
+   "type": "noun",
+   "definition": "a pause in a fight, agreed by both sides",
+   "french": "trêve",
+   "example": "The two countries agreed to a truce.",
+   "match": "\\btruces?\\b"
+  },
+  {
+   "word": "dismiss",
+   "type": "verb",
+   "definition": "to refuse to take an idea seriously",
+   "french": "rejeter, écarter",
+   "example": "The Kremlin dismissed the call for a longer pause.",
+   "match": "\\bdismiss(?:es|ed|ing)?\\b"
+  },
+  {
+   "word": "artillery",
+   "type": "noun",
+   "definition": "large guns used in war",
+   "french": "artillerie",
+   "example": "He says Russia used artillery.",
+   "match": "\\bartillery\\b"
+  },
+  {
+   "word": "tariff",
+   "type": "noun",
+   "definition": "a tax on goods that come from another country",
+   "french": "droit de douane",
+   "example": "A high tariff can make imported goods more expensive.",
+   "match": "\\btariffs?\\b"
+  },
+  {
+   "word": "export",
+   "type": "noun",
+   "definition": "a product that one country sells to another",
+   "french": "exportation",
+   "example": "Rare earth elements are an important export for China.",
+   "match": "\\bexports?\\b"
+  },
+  {
+   "word": "loophole",
+   "type": "noun",
+   "definition": "a gap in a rule that people can use to avoid it",
+   "french": "faille, échappatoire",
+   "example": "Experts say the chip rules have many loopholes.",
+   "match": "\\bloopholes?\\b"
+  },
+  {
+   "word": "adversary",
+   "type": "noun",
+   "definition": "an opponent or enemy",
+   "french": "adversaire",
+   "example": "An adversary is a country that opposes you.",
+   "match": "\\badversar(?:y|ies)\\b"
+  },
+  {
+   "word": "supermoon",
+   "type": "noun",
+   "definition": "a full moon that is closer to the Earth than usual",
+   "french": "super lune",
+   "example": "The supermoon looked bigger and brighter than usual.",
+   "match": "\\bsupermoons?\\b"
+  },
+  {
+   "word": "ornament",
+   "type": "noun",
+   "definition": "a small decoration",
+   "french": "décoration, ornement",
+   "example": "She put a red ornament on the Christmas tree.",
+   "match": "\\bornaments?\\b"
+  },
+  {
+   "word": "cassette",
+   "type": "noun",
+   "definition": "a small plastic box with tape inside for playing music",
+   "french": "cassette audio",
+   "example": "My father still has an old cassette of his favourite band.",
+   "match": "\\bcassettes?\\b"
+  },
+  {
+   "word": "streaming",
+   "type": "noun",
+   "definition": "listening to music or watching films online without owning them",
+   "french": "diffusion en continu",
+   "example": "Many people prefer streaming to buying CDs.",
+   "match": "\\bstreaming\\b"
+  },
+  {
+   "word": "booming",
+   "type": "adjective",
+   "definition": "growing very fast",
+   "french": "en plein essor",
+   "example": "Business at the shop is booming.",
+   "match": "\\bbooming\\b"
+  },
+  {
+   "word": "outdated",
+   "type": "adjective",
+   "definition": "no longer modern",
+   "french": "démodé, dépassé",
+   "example": "Many people think cassettes are outdated.",
+   "match": "\\boutdated\\b"
+  },
+  {
+   "word": "dedicated",
+   "type": "adjective",
+   "definition": "made for only one purpose or product",
+   "french": "spécialisé, dédié",
+   "example": "It is the last dedicated cassette shop in the country.",
+   "match": "\\bdedicated\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "ceasefire",
+   "category": "Politics · World",
+   "headline": "Ukraine wants a longer Christmas ceasefire",
+   "figure": "48 hours",
+   "figureLabel": "length of each planned Christmas pause in the fighting",
+   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine appears to be holding, although both sides accuse each other of breaking it. Ukraine and several European countries want a two-week pause, but the Kremlin dismissed the idea.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    }
+   ]
+  },
+  {
+   "section": "trade",
+   "category": "Economy · World",
+   "headline": "US and China extend trade truce",
+   "figure": "6 months",
+   "figureLabel": "how long the trade truce will be extended",
+   "summary": "The United States and China agreed to extend their trade truce by six months and to keep tariff rates low. However, new American plans to limit chip sales to China are causing worry and criticism.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    }
+   ]
+  },
+  {
+   "section": "moon",
+   "category": "Science · Space",
+   "headline": "Cold Moon is the biggest since 2018",
+   "figure": "2018",
+   "figureLabel": "the last time a supermoon was this big",
+   "summary": "December's Cold Moon was the biggest supermoon of 2026 and the largest since 2018. It peaked in the early hours of Christmas Eve. Nasa also shared a festive picture of a star cluster that looks like a Christmas tree.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018"
+    }
+   ]
+  },
+  {
+   "section": "tapes",
+   "category": "Culture · Music",
+   "headline": "Young people fall for cassettes again",
+   "figure": "3 times",
+   "figureLabel": "how often Mars Tapes has expanded its shop",
+   "summary": "Mars Tapes in Manchester is the last dedicated cassette shop in the United Kingdom. Business is booming because many young people collect tapes, either instead of or as well as streaming music.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "How long is each planned Christmas pause in the fighting in Ukraine?",
+   "options": [
+    "Forty-eight hours",
+    "Two weeks",
+    "One month"
+   ],
+   "answer": 0,
+   "explanation": "Three forty-eight-hour pauses are planned, including Christmas, New Year and Orthodox Christmas."
+  },
+  {
+   "question": "True or False: The Kremlin accepted the call for a longer ceasefire.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "The Kremlin dismissed the calls to extend the truce."
+  },
+  {
+   "question": "For how long will the United States and China extend their trade truce?",
+   "options": [
+    "Three months",
+    "Six months",
+    "One year"
+   ],
+   "answer": 1,
+   "explanation": "The two countries agreed to extend the truce by six months."
+  },
+  {
+   "question": "The Cold Moon was the largest supermoon since which year?",
+   "options": [
+    "2018",
+    "2022"
+   ],
+   "answer": 0,
+   "explanation": "Reports say it was the biggest of 2026 and the largest since 2018."
+  },
+  {
+   "question": "True or False: Mars Tapes is the last dedicated cassette shop in the United Kingdom.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "The shop in Manchester is described as the UK's last dedicated cassette shop."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "A",
+   "answer": "ceasefire",
+   "after": "is an agreement to stop fighting for a time."
+  },
+  {
+   "before": "A",
+   "answer": "tariff",
+   "after": "is a tax on goods that come from another country."
+  },
+  {
+   "before": "The Kremlin decided to",
+   "answer": "dismiss",
+   "after": "the calls for a longer pause."
+  },
+  {
+   "before": "A",
+   "answer": "loophole",
+   "after": "is a gap in a rule that people can use."
+  },
+  {
+   "before": "The",
+   "answer": "supermoon",
+   "after": "looked bigger and brighter than a normal full moon."
+  },
+  {
+   "before": "A small decoration on a Christmas tree is an",
+   "answer": "ornament",
+   "after": "."
+  },
+  {
+   "before": "Listening to music online is called",
+   "answer": "streaming",
+   "after": "."
+  },
+  {
+   "before": "Business at the cassette shop is",
+   "answer": "booming",
+   "after": ", so the owners expanded it."
+  }
+ ],
+ "wordBank": [
+  "loophole",
+  "ceasefire",
+  "tariff",
+  "streaming",
+  "booming",
+  "supermoon",
+  "dismiss",
+  "ornament"
+ ]
+}

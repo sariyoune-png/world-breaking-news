@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-25",
+ "dateLabel": "Friday 25 December 2026",
+ "title": "World Breaking News – 25 December",
+ "storeKey": "wbn20261225",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "cuba",
+   "n": "News 1",
+   "t": "Trump talks about Cuba"
+  },
+  {
+   "id": "shopping",
+   "n": "News 2",
+   "t": "Americans spend big but worry about prices"
+  },
+  {
+   "id": "spacewalk",
+   "n": "News 3",
+   "t": "Spacewalk repair stopped by finicky connector"
+  },
+  {
+   "id": "boxing",
+   "n": "News 4",
+   "t": "Doumbé knocks out Jake Paul in Dubai"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to knock out"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "diplomacy",
+   "type": "noun",
+   "definition": "solving problems between countries by talking",
+   "french": "la diplomatie",
+   "example": "Diplomacy is usually slow.",
+   "match": "\\bdiplomacy\\b"
+  },
+  {
+   "word": "regime change",
+   "type": "noun",
+   "definition": "removing a government and putting a new one in its place",
+   "french": "le changement de régime",
+   "example": "He did not rule out regime change.",
+   "match": "\\bregime change\\b"
+  },
+  {
+   "word": "speculation",
+   "type": "noun",
+   "definition": "guessing about something without all the facts",
+   "french": "la spéculation, les conjectures",
+   "example": "There is a lot of speculation about the decision.",
+   "match": "\\bspeculation\\b"
+  },
+  {
+   "word": "inflation",
+   "type": "noun",
+   "definition": "a rise in prices over time",
+   "french": "l'inflation",
+   "example": "Inflation makes food more expensive.",
+   "match": "\\binflation\\b"
+  },
+  {
+   "word": "affordability",
+   "type": "noun",
+   "definition": "whether people have enough money to pay for things",
+   "french": "l'accessibilité financière",
+   "example": "Families worry about affordability.",
+   "match": "\\baffordability\\b"
+  },
+  {
+   "word": "income inequality",
+   "type": "noun",
+   "definition": "a big difference between what rich and poor people earn",
+   "french": "les inégalités de revenus",
+   "example": "Income inequality is rising in many countries.",
+   "match": "\\bincome inequality\\b"
+  },
+  {
+   "word": "luxury",
+   "type": "noun",
+   "definition": "something expensive that you want but do not need",
+   "french": "le luxe",
+   "example": "A ten dollar coffee is a luxury for many people.",
+   "match": "\\bluxur(?:y|ies)\\b"
+  },
+  {
+   "word": "spacewalk",
+   "type": "noun",
+   "definition": "work done by astronauts outside a spacecraft",
+   "french": "la sortie dans l'espace",
+   "example": "The astronauts did a spacewalk on Christmas Eve.",
+   "match": "\\bspacewalks?\\b"
+  },
+  {
+   "word": "connector",
+   "type": "noun",
+   "definition": "a part that joins two other parts together",
+   "french": "le connecteur, le raccord",
+   "example": "The connector was very difficult to open.",
+   "match": "\\bconnectors?\\b"
+  },
+  {
+   "word": "faulty",
+   "type": "adjective",
+   "definition": "not working correctly",
+   "french": "défectueux",
+   "example": "The team needed to replace the faulty pump.",
+   "match": "\\bfaulty\\b"
+  },
+  {
+   "word": "finicky",
+   "type": "adjective",
+   "definition": "difficult and very sensitive, needing great care",
+   "french": "capricieux, délicat",
+   "example": "The finicky connector stopped the repair.",
+   "match": "\\bfinicky\\b"
+  },
+  {
+   "word": "farcical",
+   "type": "adjective",
+   "definition": "so silly that it is hard to take seriously",
+   "french": "grotesque, ridicule",
+   "example": "The BBC describes a farcical night in Dubai.",
+   "match": "\\bfarcical\\b"
+  },
+  {
+   "word": "crossroads",
+   "type": "noun",
+   "definition": "a moment when you must choose which way to go",
+   "french": "le carrefour, un moment décisif",
+   "example": "His career is at a crossroads.",
+   "match": "\\bcrossroads\\b"
+  },
+  {
+   "word": "outpoint",
+   "type": "verb",
+   "definition": "to win because the judges give you more points",
+   "french": "battre aux points",
+   "example": "She will outpoint her rival if she stays calm.",
+   "match": "\\boutpoint(?:s|ed|ing)?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "cuba",
+   "category": "Politics · World",
+   "headline": "Trump talks about Cuba and regime change",
+   "figure": "A few weeks",
+   "figureLabel": "Time until a decision on possible military action, according to The Guardian",
+   "summary": "President Trump spoke about Cuba on Christmas Eve and called it a failed nation. According to Al Jazeera, he did not rule out regime change. The BBC says talk of military action is growing, and The Guardian says a decision will come in a few weeks.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    }
+   ]
+  },
+  {
+   "section": "shopping",
+   "category": "Economy · Society",
+   "headline": "Americans spend big but worry about prices",
+   "figure": "5%",
+   "figureLabel": "Rise in US holiday spending, according to Al Jazeera",
+   "summary": "Americans are spending about one trillion dollars this holiday season. However, there are persistent concerns about inflation and affordability. The Guardian says some people buy luxuries and others buy necessities.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
+    }
+   ]
+  },
+  {
+   "section": "spacewalk",
+   "category": "Science · Space",
+   "headline": "Spacewalk repair stopped by finicky connector",
+   "figure": "1 of 4",
+   "figureLabel": "Ammonia lines the astronauts could not disconnect",
+   "summary": "Two astronauts did an urgent Christmas Eve spacewalk to replace a faulty coolant pump. A finicky connector stopped them from disconnecting one of four ammonia lines. Nasa says the crew met repeated problems.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace"
+    }
+   ]
+  },
+  {
+   "section": "boxing",
+   "category": "Sport · Boxing",
+   "headline": "Doumbé knocks out Jake Paul in Dubai",
+   "figure": "6th round",
+   "figureLabel": "When Doumbé knocked out Paul, with one second left",
+   "summary": "Cédric Doumbé knocked out Jake Paul in the sixth round of their fight in Dubai. The BBC calls the night farcical because Paul then squared up to KSI. Meanwhile, Chantelle Cameron beat Mikaela Mayer again to keep her titles.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "What did President Trump call Cuba on Christmas Eve?",
+   "options": [
+    "A failed nation",
+    "A close friend",
+    "A rich island"
+   ],
+   "answer": 0,
+   "explanation": "According to Al Jazeera, he called the island a failed nation."
+  },
+  {
+   "question": "True or False: US holiday spending is up by five percent this season.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "Al Jazeera says US spending surged five percent this holiday season."
+  },
+  {
+   "question": "What stopped the astronauts from finishing the repair?",
+   "options": [
+    "A storm",
+    "A finicky connector",
+    "A lost tool"
+   ],
+   "answer": 1,
+   "explanation": "They could not disconnect one of four ammonia lines because of a finicky connector."
+  },
+  {
+   "question": "In which round did Doumbé knock out Jake Paul?",
+   "options": [
+    "The fourth round",
+    "The sixth round",
+    "The eighth round"
+   ],
+   "answer": 1,
+   "explanation": "The knockout came with one second left in the sixth round."
+  },
+  {
+   "question": "True or False: Chantelle Cameron lost to Mikaela Mayer.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "Cameron beat Mayer for the second time and kept her unified titles."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "Solving problems between countries by talking is called",
+   "answer": "diplomacy",
+   "after": "."
+  },
+  {
+   "before": "When prices go up over time, we call it",
+   "answer": "inflation",
+   "after": "."
+  },
+  {
+   "before": "A moment when you must choose which way to go is a",
+   "answer": "crossroads",
+   "after": "."
+  },
+  {
+   "before": "Astronauts leave the station during a",
+   "answer": "spacewalk",
+   "after": "to repair machines."
+  },
+  {
+   "before": "Something that is not working correctly is",
+   "answer": "faulty",
+   "after": "."
+  },
+  {
+   "before": "The part that was difficult and sensitive was described as",
+   "answer": "finicky",
+   "after": "."
+  },
+  {
+   "before": "Removing a government and putting a new one in its place is called",
+   "answer": "regime change",
+   "after": "."
+  },
+  {
+   "before": "A night that is so silly that it is hard to take seriously is",
+   "answer": "farcical",
+   "after": "."
+  }
+ ],
+ "wordBank": [
+  "regime change",
+  "spacewalk",
+  "farcical",
+  "inflation",
+  "crossroads",
+  "diplomacy",
+  "finicky",
+  "faulty"
+ ]
+}

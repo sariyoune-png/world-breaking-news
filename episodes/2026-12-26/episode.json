@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-26",
+ "dateLabel": "Saturday 26 December 2026",
+ "title": "World Breaking News – 26 December",
+ "storeKey": "wbn20261226",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "truce",
+   "n": "News 1",
+   "t": "The Christmas truce ends in Ukraine"
+  },
+  {
+   "id": "energy",
+   "n": "News 2",
+   "t": "Diesel gets cheaper while oil giants earn billions"
+  },
+  {
+   "id": "bees",
+   "n": "News 3",
+   "t": "An Italian town votes on rights for bees"
+  },
+  {
+   "id": "music",
+   "n": "News 4",
+   "t": "Last Christmas is number one again"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to call for"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "truce",
+   "type": "noun",
+   "definition": "an agreement to stop fighting for a short time",
+   "french": "trêve",
+   "example": "The truce ended on Friday evening.",
+   "match": "\\btruces?\\b"
+  },
+  {
+   "word": "ceasefire",
+   "type": "noun",
+   "definition": "a time when both sides stop fighting",
+   "french": "cessez-le-feu",
+   "example": "Both sides accused each other of breaking the ceasefire.",
+   "match": "\\bceasefires?\\b"
+  },
+  {
+   "word": "shelter",
+   "type": "verb",
+   "definition": "to go to a safe place to protect yourself",
+   "french": "se mettre à l'abri",
+   "example": "The mayor urged people to shelter.",
+   "match": "\\bshelter(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "airspace",
+   "type": "noun",
+   "definition": "the sky above a country",
+   "french": "espace aérien",
+   "example": "A missile entered Finland's airspace.",
+   "match": "\\bairspace\\b"
+  },
+  {
+   "word": "intercept",
+   "type": "verb",
+   "definition": "to stop something before it arrives",
+   "french": "intercepter",
+   "example": "The air force intercepted the threat.",
+   "match": "\\bintercept(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "alliance",
+   "type": "noun",
+   "definition": "a group of countries that work together",
+   "french": "alliance",
+   "example": "NATO is a military alliance.",
+   "match": "\\balliances?\\b"
+  },
+  {
+   "word": "diesel",
+   "type": "noun",
+   "definition": "a fuel for trucks, buses and many machines",
+   "french": "gazole",
+   "example": "The price of diesel fell this week.",
+   "match": "\\bdiesel\\b"
+  },
+  {
+   "word": "profit",
+   "type": "noun",
+   "definition": "the money a company keeps after paying its costs",
+   "french": "bénéfice",
+   "example": "The company made a big profit last year.",
+   "match": "\\bprofits?\\b"
+  },
+  {
+   "word": "soaring",
+   "type": "adjective",
+   "definition": "rising very fast",
+   "french": "qui s'envole",
+   "example": "Soaring prices worry many families.",
+   "match": "\\bsoaring\\b"
+  },
+  {
+   "word": "sentient",
+   "type": "adjective",
+   "definition": "able to feel things",
+   "french": "sensible, doué de sensibilité",
+   "example": "The rule says that bees are sentient beings.",
+   "match": "\\bsentient\\b"
+  },
+  {
+   "word": "habitat",
+   "type": "noun",
+   "definition": "the natural home of an animal or plant",
+   "french": "habitat",
+   "example": "Bees need a safe habitat.",
+   "match": "\\bhabitats?\\b"
+  },
+  {
+   "word": "sustainable",
+   "type": "adjective",
+   "definition": "good for nature over a long time",
+   "french": "durable",
+   "example": "The town supports sustainable farming.",
+   "match": "\\bsustainable\\b"
+  },
+  {
+   "word": "chart",
+   "type": "noun",
+   "definition": "a list of the most popular songs",
+   "french": "classement",
+   "example": "The song is at the top of the chart.",
+   "match": "\\bcharts?\\b"
+  },
+  {
+   "word": "anniversary",
+   "type": "noun",
+   "definition": "a day when you remember an important event from the past",
+   "french": "anniversaire (commémoration)",
+   "example": "This week is the tenth anniversary of his death.",
+   "match": "\\banniversary\\b"
+  },
+  {
+   "word": "classic",
+   "type": "noun",
+   "definition": "something that stays popular for many years",
+   "french": "classique",
+   "example": "Last Christmas is a festive classic.",
+   "match": "\\bclassics?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "truce",
+   "category": "Politics · World",
+   "headline": "Christmas truce ends in Ukraine",
+   "figure": "1 of 3",
+   "figureLabel": "The Christmas truce was the first of three planned holiday truces",
+   "summary": "The Christmas truce between Russia and Ukraine ended on Friday evening, and Russia rejected calls to extend it. The BBC later reported a missile attack on Kyiv. NATO also said it will strengthen its eastern defences after Finland intercepted a suspected Russian missile.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    }
+   ]
+  },
+  {
+   "section": "energy",
+   "category": "Economy · Energy",
+   "headline": "Diesel falls, oil profits soar",
+   "figure": "$218bn",
+   "figureLabel": "Expected 2026 profits of eight big Western oil companies",
+   "summary": "The price of diesel in the United States fell below five dollars a gallon for the first time in months. Meanwhile, eight big Western oil companies are expected to make two hundred and eighteen billion dollars in profit this year. That is more than double last year.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars"
+    }
+   ]
+  },
+  {
+   "section": "bees",
+   "category": "Environment · Europe",
+   "headline": "Italian town may give rights to bees",
+   "figure": "First",
+   "figureLabel": "It would be the first municipality in Europe to give rights to bees",
+   "summary": "The small Italian town of Sant'Angelo Limosano is voting on a rule that recognises bees as sentient beings. The idea comes from a campaign that began in Peru and is spreading around the world. The rule also protects habitats and supports sustainable farming.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe"
+    }
+   ]
+  },
+  {
+   "section": "music",
+   "category": "Culture · Music",
+   "headline": "Wham's Last Christmas tops the chart again",
+   "figure": "3 times",
+   "figureLabel": "Last Christmas has now been Christmas number one three times",
+   "summary": "Wham's Last Christmas is the UK Christmas number one for the third time. According to the Official Charts Company, no other act has done this with the same recording. The result comes on the tenth anniversary of George Michael's death.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "When did the Christmas truce between Russia and Ukraine run?",
+   "options": [
+    "From Wednesday to Friday",
+    "For one month",
+    "Only on New Year's Day"
+   ],
+   "answer": 0,
+   "explanation": "According to NPR, the ceasefire ran from Wednesday to Friday, Christmas Day."
+  },
+  {
+   "question": "True or False: Russia accepted the calls to extend the truce.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "Russia rejected the Ukrainian and European calls for an extension."
+  },
+  {
+   "question": "What fell below five dollars a gallon in the United States?",
+   "options": [
+    "Diesel",
+    "Milk",
+    "Bus tickets"
+   ],
+   "answer": 0,
+   "explanation": "NPR reported that diesel fell below five dollars a gallon for the first time in months."
+  },
+  {
+   "question": "What could the Italian town of Sant'Angelo Limosano be the first in Europe to do?",
+   "options": [
+    "Give rights to bees",
+    "Ban all cars",
+    "Build a new airport"
+   ],
+   "answer": 0,
+   "explanation": "The town is voting on a rule that recognises bees as sentient beings."
+  },
+  {
+   "question": "Which group has the UK Christmas number one this year?",
+   "options": [
+    "Wham!",
+    "Elton John",
+    "Bonnie Tyler"
+   ],
+   "answer": 0,
+   "explanation": "Wham's Last Christmas is the Christmas number one for the third time."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "A ",
+   "answer": "truce",
+   "after": " is an agreement to stop fighting for a short time."
+  },
+  {
+   "before": "The mayor of Kyiv urged residents to ",
+   "answer": "shelter",
+   "after": " in a safe place."
+  },
+  {
+   "before": "Finland said a missile entered its ",
+   "answer": "airspace",
+   "after": " two days ago."
+  },
+  {
+   "before": "Trucks and buses often use ",
+   "answer": "diesel",
+   "after": " as fuel."
+  },
+  {
+   "before": "A ",
+   "answer": "profit",
+   "after": " is the money a company keeps after it pays all its costs."
+  },
+  {
+   "before": "The Italian rule says that bees are ",
+   "answer": "sentient",
+   "after": " beings, able to feel things."
+  },
+  {
+   "before": "A ",
+   "answer": "habitat",
+   "after": " is the natural home of an animal."
+  },
+  {
+   "before": "This week is the tenth ",
+   "answer": "anniversary",
+   "after": " of George Michael's death."
+  }
+ ],
+ "wordBank": [
+  "airspace",
+  "truce",
+  "diesel",
+  "shelter",
+  "habitat",
+  "profit",
+  "sentient",
+  "anniversary"
+ ]
+}

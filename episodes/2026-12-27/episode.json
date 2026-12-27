@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-27",
+ "dateLabel": "Sunday 27 December 2026",
+ "title": "World Breaking News – 27 December",
+ "storeKey": "wbn20261227",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "israel",
+   "n": "News 1",
+   "t": "Violent protests in Tel Aviv against the new government"
+  },
+  {
+   "id": "shopping",
+   "n": "News 2",
+   "t": "Fewer shoppers on Boxing Day in the UK"
+  },
+  {
+   "id": "nature",
+   "n": "News 3",
+   "t": "Beavers, rare birds and a new idea to help nature"
+  },
+  {
+   "id": "books",
+   "n": "News 4",
+   "t": "A rare Hobbit and a new Harry Potter series"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to turn to"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "protest",
+   "type": "noun",
+   "definition": "a public event where people show that they disagree with something",
+   "french": "manifestation, protestation",
+   "example": "There was a big protest in the city on Saturday night.",
+   "match": "\\bprotests?\\b"
+  },
+  {
+   "word": "barricade",
+   "type": "noun",
+   "definition": "a barrier that stops people from entering a place",
+   "french": "barricade",
+   "example": "The crowd pushed through the barricade.",
+   "match": "\\bbarricades?\\b"
+  },
+  {
+   "word": "incitement",
+   "type": "noun",
+   "definition": "words or actions that push people towards anger or violence",
+   "french": "incitation",
+   "example": "The prime minister warned against incitement.",
+   "match": "\\bincitement\\b"
+  },
+  {
+   "word": "oust",
+   "type": "verb",
+   "definition": "to force someone or a government to leave power",
+   "french": "évincer, destituer",
+   "example": "The protesters want to oust the government.",
+   "match": "\\boust(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "footfall",
+   "type": "noun",
+   "definition": "the number of people who walk into shops or shopping areas",
+   "french": "fréquentation",
+   "example": "Footfall was lower on Boxing Day this year.",
+   "match": "\\bfootfall\\b"
+  },
+  {
+   "word": "budget",
+   "type": "noun",
+   "definition": "the money that a person or a family has to spend",
+   "french": "budget",
+   "example": "My budget is tight at the end of the month.",
+   "match": "\\bbudgets?\\b"
+  },
+  {
+   "word": "scammer",
+   "type": "noun",
+   "definition": "a person who tries to steal your money by lying",
+   "french": "escroc, arnaqueur",
+   "example": "A scammer sent me a false message.",
+   "match": "\\bscammers?\\b"
+  },
+  {
+   "word": "second-hand",
+   "type": "adjective",
+   "definition": "already used by someone else before",
+   "french": "d'occasion",
+   "example": "She bought a second-hand coat at the market.",
+   "match": "\\bsecond-hand\\b"
+  },
+  {
+   "word": "habitat",
+   "type": "noun",
+   "definition": "the natural home of animals and plants",
+   "french": "habitat",
+   "example": "A wetland is a good habitat for many birds.",
+   "match": "\\bhabitats?\\b"
+  },
+  {
+   "word": "drought",
+   "type": "noun",
+   "definition": "a long time with too little rain",
+   "french": "sécheresse",
+   "example": "The drought made life hard for farmers.",
+   "match": "\\bdroughts?\\b"
+  },
+  {
+   "word": "carbon credit",
+   "type": "noun",
+   "definition": "a certificate that shows a project has helped the climate",
+   "french": "crédit carbone",
+   "example": "A business can buy a carbon credit.",
+   "match": "\\bcarbon credits?\\b"
+  },
+  {
+   "word": "donation",
+   "type": "noun",
+   "definition": "something that people give to a charity for free",
+   "french": "don",
+   "example": "The shop sells books from donations.",
+   "match": "\\bdonations?\\b"
+  },
+  {
+   "word": "stream",
+   "type": "verb",
+   "definition": "to watch a programme online, not on a normal channel",
+   "french": "diffuser en streaming, regarder en ligne",
+   "example": "Many fans stream series on their phones.",
+   "match": "\\bstream(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "verdict",
+   "type": "noun",
+   "definition": "an opinion or a final decision about something",
+   "french": "verdict, jugement",
+   "example": "Critics gave their verdict on the new show.",
+   "match": "\\bverdicts?\\b"
+  },
+  {
+   "word": "focal point",
+   "type": "noun",
+   "definition": "the main thing that people pay attention to",
+   "french": "point central",
+   "example": "The King's message was a focal point of the day.",
+   "match": "\\bfocal points?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "israel",
+   "category": "Politics · Middle East",
+   "headline": "Violent protests in Tel Aviv against new government",
+   "figure": "Hundreds",
+   "figureLabel": "of demonstrators broke through barricades onto a main highway",
+   "summary": "Supporters of former prime minister Benjamin Netanyahu clashed with police in Tel Aviv. Netanyahu says the rallies will continue until the new government of Gadi Eisenkot is ousted. Minister Yair Golan will hold an emergency meeting with the prime minister on Sunday.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    }
+   ]
+  },
+  {
+   "section": "shopping",
+   "category": "Economy · UK",
+   "headline": "Fewer shoppers on Boxing Day in the UK",
+   "figure": "13%",
+   "figureLabel": "fall in high street shoppers on Boxing Day, according to The Guardian",
+   "summary": "Fewer people went shopping on Boxing Day in the UK, according to MRI Software. Tight budgets and poor weather may be the reasons. Meanwhile, some younger shoppers may be choosing second-hand finds.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+    }
+   ]
+  },
+  {
+   "section": "nature",
+   "category": "Environment · UK",
+   "headline": "Beavers, rare birds and carbon credits",
+   "figure": "3",
+   "figureLabel": "rare bird types seen in the North East: egrets, waxwings and spoonbills",
+   "summary": "A beaver family is creating a new wetland in Lincolnshire. Rare birds are being seen more often in the North East of England, which is part of climate change. A Manx scheme could pay landowners to help nature through carbon credits.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko"
+    }
+   ]
+  },
+  {
+   "section": "books",
+   "category": "Culture · UK",
+   "headline": "Rare Hobbit sold, Harry Potter show streamed",
+   "figure": "£5,200",
+   "figureLabel": "price of a rare copy of The Hobbit found in an Oxfam shop",
+   "summary": "A rare copy of The Hobbit, found among donations in a London Oxfam bookshop, sold for five thousand two hundred pounds. Meanwhile, two point seven million fans in the UK streamed the new Harry Potter show. The King's Christmas message was still watched by at least five million people.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Who lost power after an inconclusive election in October?",
+   "options": [
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "Yair Golan"
+   ],
+   "answer": 1,
+   "explanation": "Benjamin Netanyahu lost power after the October election, and Gadi Eisenkot is now the new prime minister."
+  },
+  {
+   "question": "True or False: More people went shopping on Boxing Day than last year in the UK.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "False. Shopper numbers were lower than last year, according to MRI Software."
+  },
+  {
+   "question": "Who could buy the carbon credits in the Manx scheme?",
+   "options": [
+    "Businesses",
+    "Beavers",
+    "Schools"
+   ],
+   "answer": 0,
+   "explanation": "The proposed rules say restoration projects could create carbon credits that could be sold to businesses."
+  },
+  {
+   "question": "Where was the rare copy of The Hobbit found?",
+   "options": [
+    "In a London Oxfam bookshop",
+    "In a school",
+    "In a Scottish library"
+   ],
+   "answer": 0,
+   "explanation": "It was found among donations at the Oxfam bookshop on Portobello Road in west London."
+  },
+  {
+   "question": "True or False: Two point seven million fans in the UK streamed the new Harry Potter show.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "True. The BBC reports that two point seven million fans in the UK streamed the show."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "Police built a",
+   "answer": "barricade",
+   "after": "to stop the crowd."
+  },
+  {
+   "before": "Netanyahu wants to",
+   "answer": "oust",
+   "after": "the new government."
+  },
+  {
+   "before": "Shop owners check the",
+   "answer": "footfall",
+   "after": "to see how many people visit."
+  },
+  {
+   "before": "The family has a tight",
+   "answer": "budget",
+   "after": "after Christmas."
+  },
+  {
+   "before": "A",
+   "answer": "scammer",
+   "after": "tried to steal my money online."
+  },
+  {
+   "before": "A beaver family can create a new wetland",
+   "answer": "habitat",
+   "after": "for many animals."
+  },
+  {
+   "before": "A long",
+   "answer": "drought",
+   "after": "means there is very little rain."
+  },
+  {
+   "before": "She bought a",
+   "answer": "second-hand",
+   "after": "bike at the car boot sale."
+  }
+ ],
+ "wordBank": [
+  "second-hand",
+  "barricade",
+  "footfall",
+  "scammer",
+  "habitat",
+  "budget",
+  "drought",
+  "oust"
+ ]
+}

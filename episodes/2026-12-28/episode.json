@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-28",
+ "dateLabel": "Monday 28 December 2026",
+ "title": "World Breaking News – 28 December",
+ "storeKey": "wbn20261228",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "cuba",
+   "n": "News 1",
+   "t": "The United States strikes Cuba"
+  },
+  {
+   "id": "shops",
+   "n": "News 2",
+   "t": "A famous Paris shop closes"
+  },
+  {
+   "id": "space",
+   "n": "News 3",
+   "t": "Spacewalk and a sky full of lights"
+  },
+  {
+   "id": "sport",
+   "n": "News 4",
+   "t": "Cricket, darts and a horse race surprise"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to carry out"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "strike",
+   "type": "noun",
+   "definition": "a military attack on one target",
+   "french": "une frappe",
+   "example": "The president said the army carried out a strike on a naval facility.",
+   "match": "\\bstrikes?\\b"
+  },
+  {
+   "word": "escalation",
+   "type": "noun",
+   "definition": "a step that makes a conflict bigger or more serious",
+   "french": "une escalade",
+   "example": "Cuba wants to avoid a military escalation.",
+   "match": "\\bescalations?\\b"
+  },
+  {
+   "word": "condemn",
+   "type": "verb",
+   "definition": "to say strongly that something is wrong",
+   "french": "condamner",
+   "example": "Many leaders condemned the attack.",
+   "match": "\\bcondemn(?:s|ed|ing)?\\b"
+  },
+  {
+   "word": "threat",
+   "type": "noun",
+   "definition": "something that can cause danger",
+   "french": "une menace",
+   "example": "Trump said Cuba was a direct threat.",
+   "match": "\\bthreats?\\b"
+  },
+  {
+   "word": "department store",
+   "type": "noun",
+   "definition": "a very big shop with many floors that sells many things",
+   "french": "un grand magasin",
+   "example": "BHV is a historic department store in Paris.",
+   "match": "\\bdepartment stores?\\b"
+  },
+  {
+   "word": "takeover bid",
+   "type": "noun",
+   "definition": "an offer to buy a company",
+   "french": "une offre de rachat",
+   "example": "The recent takeover bids failed.",
+   "match": "\\btakeover bids?\\b"
+  },
+  {
+   "word": "disruption",
+   "type": "noun",
+   "definition": "a problem that delays or stops normal service",
+   "french": "une perturbation",
+   "example": "Rail authorities warned of severe disruption.",
+   "match": "\\bdisruptions?\\b"
+  },
+  {
+   "word": "urge",
+   "type": "verb",
+   "definition": "to strongly advise someone to do something",
+   "french": "exhorter, presser",
+   "example": "Passengers were urged not to travel.",
+   "match": "\\burg(?:e|es|ed|ing)\\b"
+  },
+  {
+   "word": "footfall",
+   "type": "noun",
+   "definition": "the number of people who visit shops and shopping areas",
+   "french": "la fréquentation",
+   "example": "Footfall was eleven percent below last year.",
+   "match": "\\bfootfall\\b"
+  },
+  {
+   "word": "spacewalk",
+   "type": "noun",
+   "definition": "work done by astronauts outside their spacecraft",
+   "french": "une sortie dans l'espace",
+   "example": "The astronauts completed a spacewalk of six hours.",
+   "match": "\\bspacewalks?\\b"
+  },
+  {
+   "word": "faulty",
+   "type": "adjective",
+   "definition": "not working well",
+   "french": "défectueux",
+   "example": "They tried to fix a faulty pump.",
+   "match": "\\bfaulty\\b"
+  },
+  {
+   "word": "meteor shower",
+   "type": "noun",
+   "definition": "many small space rocks that burn in the sky and make lines of light",
+   "french": "une pluie de météores",
+   "example": "The meteor shower is active until twelve January.",
+   "match": "\\bmeteor showers?\\b"
+  },
+  {
+   "word": "planet",
+   "type": "noun",
+   "definition": "a large object that moves around the Sun",
+   "french": "une planète",
+   "example": "Mars is an orange planet.",
+   "match": "\\bplanets?\\b"
+  },
+  {
+   "word": "run chase",
+   "type": "noun",
+   "definition": "when a cricket team must score many runs to win",
+   "french": "une poursuite de points (au cricket)",
+   "example": "England face a daunting run chase.",
+   "match": "\\brun chases?\\b"
+  },
+  {
+   "word": "outsider",
+   "type": "noun",
+   "definition": "a horse or player that few people expect to win",
+   "french": "un outsider",
+   "example": "Fishery Lane was an outsider in the race.",
+   "match": "\\boutsiders?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "cuba",
+   "category": "Politics · World",
+   "headline": "US strikes Cuba, world reacts",
+   "figure": "Many decades",
+   "figureLabel": "The Guardian says this is the biggest escalation between the two countries in that time",
+   "summary": "President Trump says the US carried out a precision strike on a naval facility in Havana. Cuba says it wants to avoid escalation but will defend itself. World leaders, US lawmakers and Cuban Americans reacted in very different ways.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+    }
+   ]
+  },
+  {
+   "section": "shops",
+   "category": "Economy · Society",
+   "headline": "Paris department store BHV closes",
+   "figure": "170 years",
+   "figureLabel": "The age of the BHV store in Paris",
+   "summary": "The historic BHV department store in Paris is closing after one hundred and seventy years. In the UK, rail passengers in some areas were urged not to travel because of severe disruption. Boxing Day footfall was also eleven percent below last year.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"
+    }
+   ]
+  },
+  {
+   "section": "space",
+   "category": "Science · Space",
+   "headline": "Astronauts fix pump, meteors coming",
+   "figure": "6 hours",
+   "figureLabel": "The length of the spacewalk at the ISS",
+   "summary": "Two astronauts completed a six-hour spacewalk to fix a faulty pump on the International Space Station. The Quadrantid meteor shower will peak between the third and fourth of January. This week you can also see Jupiter, Mars and the star Regulus.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "category": "Sport · World",
+   "headline": "Bedingham's 182 puts England under pressure",
+   "figure": "182",
+   "figureLabel": "Runs scored by David Bedingham on day three",
+   "summary": "David Bedingham scored one hundred and eighty-two runs, so England face a hard run chase in the second Test against South Africa. Teenager Archie Self lost at the darts world championship, while Gary Anderson is through. The outsider Fishery Lane won the Welsh Grand National.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "What did President Trump call the US attack on Cuba?",
+   "options": [
+    "A trade deal",
+    "A precision strike",
+    "A peace plan"
+   ],
+   "answer": 1,
+   "explanation": "Trump called it a precision strike on a naval facility in Havana."
+  },
+  {
+   "question": "True or False: The BHV store in Paris opened in 1856.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "BHV opened in eighteen fifty-six and is closing after one hundred and seventy years."
+  },
+  {
+   "question": "How long was the spacewalk on the International Space Station?",
+   "options": [
+    "Two hours",
+    "Four hours",
+    "Six hours"
+   ],
+   "answer": 2,
+   "explanation": "Anil Menon and Joshua Kutryk completed a spacewalk of six hours."
+  },
+  {
+   "question": "When is the best time to watch the Quadrantid meteor shower?",
+   "options": [
+    "Between 3 and 4 January",
+    "On 28 December",
+    "After 12 January"
+   ],
+   "answer": 0,
+   "explanation": "The peak viewing is expected between the third and fourth of January."
+  },
+  {
+   "question": "True or False: Archie Self beat Andrew Gilding at the PDC World Championship.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "Self lost four to two, so his dream run ended."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "Donald Trump said the US carried out a precision",
+   "answer": "strike",
+   "after": "on Havana."
+  },
+  {
+   "before": "To",
+   "answer": "condemn",
+   "after": "means to say strongly that something is wrong."
+  },
+  {
+   "before": "BHV is a historic",
+   "answer": "department store",
+   "after": "in Paris."
+  },
+  {
+   "before": "Rail authorities warned of severe",
+   "answer": "disruption",
+   "after": "in northern England."
+  },
+  {
+   "before": "The astronauts completed a six-hour",
+   "answer": "spacewalk",
+   "after": "outside the ISS."
+  },
+  {
+   "before": "They tried to fix a",
+   "answer": "faulty",
+   "after": "pump."
+  },
+  {
+   "before": "The Quadrantid",
+   "answer": "meteor shower",
+   "after": "is active until twelve January."
+  },
+  {
+   "before": "Fishery Lane was an",
+   "answer": "outsider",
+   "after": "in the Welsh Grand National."
+  }
+ ],
+ "wordBank": [
+  "strike",
+  "department store",
+  "spacewalk",
+  "condemn",
+  "disruption",
+  "outsider",
+  "meteor shower",
+  "faulty"
+ ]
+}

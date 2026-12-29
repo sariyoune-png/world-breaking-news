@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-29",
+ "dateLabel": "Tuesday 29 December 2026",
+ "title": "World Breaking News – 29 December",
+ "storeKey": "wbn20261229",
+ "status": "published",
+ "sections": [
+  {
+   "id": "intro",
+   "n": "Intro",
+   "t": "Welcome & headlines"
+  },
+  {
+   "id": "chips",
+   "n": "News 1",
+   "t": "Trump will not sign the AI chip bill"
+  },
+  {
+   "id": "holiday",
+   "n": "News 2",
+   "t": "After Christmas in the UK: returns, trains and evictions"
+  },
+  {
+   "id": "ageing",
+   "n": "News 3",
+   "t": "Could weight-loss drugs slow ageing?"
+  },
+  {
+   "id": "darts",
+   "n": "News 4",
+   "t": "Gurney stuns Van Veen at the darts"
+  },
+  {
+   "id": "word",
+   "n": "Expression",
+   "t": "to fight back"
+  },
+  {
+   "id": "outro",
+   "n": "Outro",
+   "t": "Review & question"
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "bill",
+   "type": "noun",
+   "definition": "a plan for a new law",
+   "french": "projet de loi",
+   "example": "The president will not sign the bill.",
+   "match": "\\bbills?\\b"
+  },
+  {
+   "word": "export",
+   "type": "noun",
+   "definition": "a product that one country sells to another country",
+   "french": "exportation",
+   "example": "The bill limits chip exports.",
+   "match": "\\bexports?\\b"
+  },
+  {
+   "word": "scandal",
+   "type": "noun",
+   "definition": "a story about bad behaviour that shocks the public",
+   "french": "scandale",
+   "example": "The chip scandal is in the news.",
+   "match": "\\bscandals?\\b"
+  },
+  {
+   "word": "smuggling",
+   "type": "noun",
+   "definition": "moving goods secretly and illegally",
+   "french": "contrebande",
+   "example": "The firm is under scrutiny over alleged smuggling.",
+   "match": "\\bsmuggling\\b"
+  },
+  {
+   "word": "refund",
+   "type": "noun",
+   "definition": "money that a shop gives back to you",
+   "french": "remboursement",
+   "example": "I asked the shop for a refund.",
+   "match": "\\brefunds?\\b"
+  },
+  {
+   "word": "disruption",
+   "type": "noun",
+   "definition": "a problem that stops things from working normally",
+   "french": "perturbation",
+   "example": "There is severe disruption on the railway.",
+   "match": "\\bdisruptions?\\b"
+  },
+  {
+   "word": "eviction",
+   "type": "noun",
+   "definition": "when a landlord forces a tenant to leave a home",
+   "french": "expulsion",
+   "example": "The family feared an eviction.",
+   "match": "\\bevictions?\\b"
+  },
+  {
+   "word": "landlord",
+   "type": "noun",
+   "definition": "a person who owns a home and rents it to someone",
+   "french": "propriétaire (bailleur)",
+   "example": "The landlord started court proceedings.",
+   "match": "\\blandlords?\\b"
+  },
+  {
+   "word": "hormone",
+   "type": "noun",
+   "definition": "a chemical message that travels around the body",
+   "french": "hormone",
+   "example": "The drugs copy a gut hormone.",
+   "match": "\\bhormones?\\b"
+  },
+  {
+   "word": "life expectancy",
+   "type": "noun",
+   "definition": "the number of years someone is expected to live",
+   "french": "espérance de vie",
+   "example": "Life expectancy is higher in some countries.",
+   "match": "\\blife expectancy\\b"
+  },
+  {
+   "word": "ageing",
+   "type": "noun",
+   "definition": "the way the body changes as we get older",
+   "french": "vieillissement",
+   "example": "Scientists study the ageing process.",
+   "match": "\\bageing\\b"
+  },
+  {
+   "word": "seed",
+   "type": "noun",
+   "definition": "a player with a high ranking in a tournament",
+   "french": "tête de série",
+   "example": "He was the second seed.",
+   "match": "\\bseeds?\\b"
+  },
+  {
+   "word": "comeback",
+   "type": "noun",
+   "definition": "when someone recovers after a bad moment and wins",
+   "french": "retour en force",
+   "example": "It was a stunning comeback.",
+   "match": "\\bcomebacks?\\b"
+  },
+  {
+   "word": "unemployed",
+   "type": "adjective",
+   "definition": "without a job",
+   "french": "au chômage",
+   "example": "The coach was unemployed in 2013.",
+   "match": "\\bunemployed\\b"
+  },
+  {
+   "word": "tablet",
+   "type": "noun",
+   "definition": "a small pill that you swallow",
+   "french": "comprimé",
+   "example": "New tablet forms were approved this year.",
+   "match": "\\btablets?\\b"
+  }
+ ],
+ "headlines": [
+  {
+   "section": "chips",
+   "category": "Politics · World",
+   "headline": "Trump will not sign AI chip bill",
+   "figure": "1st",
+   "figureLabel": "Singapore is the first country to charge Megaspeed",
+   "summary": "President Trump says he will not sign a bill that limits AI chip exports, but he will let it move forward. Meanwhile, Singapore is the first country to charge the firm Megaspeed over alleged chip smuggling.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+    }
+   ]
+  },
+  {
+   "section": "holiday",
+   "category": "Economy · Society",
+   "headline": "UK: gift returns, busy trains, eviction rush",
+   "figure": "31 July",
+   "figureLabel": "deadline for landlords to start court proceedings",
+   "summary": "After Christmas, UK shoppers have rights to return or exchange presents, and shops often help. Meanwhile, rail authorities warned of severe disruption in northern England and Scotland, and landlords rushed to court before no-fault evictions ended.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro"
+    }
+   ]
+  },
+  {
+   "section": "ageing",
+   "category": "Science · Health",
+   "headline": "Weight-loss drugs may slow ageing",
+   "figure": "1 in 10",
+   "figureLabel": "UK homes that use these drugs, says a survey",
+   "summary": "Researchers say weight-loss drugs such as Mounjaro, Wegovy and Ozempic could influence ageing. Studies in animals show an effect on life expectancy that is independent of weight loss. Nearly one in ten UK homes use these drugs, according to a survey.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
+    }
+   ]
+  },
+  {
+   "section": "darts",
+   "category": "Sport · Culture",
+   "headline": "Gurney fights back to stun Van Veen",
+   "figure": "4 - 3",
+   "figureLabel": "Gurney's win over second seed Van Veen",
+   "summary": "At the PDC World Championship, Daryl Gurney came back from three sets to one down to beat second seed Gian van Veen. Cristiano Ronaldo says one thousand goals would beat winning the Ballon d'Or, and Spain's coach Luis de la Fuente tells his story.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Why does Trump say he will not sign the AI chip bill?",
+   "options": [
+    "It costs too much money",
+    "It would damage the US relationship with China",
+    "It is too short"
+   ],
+   "answer": 1,
+   "explanation": "Trump said the bill would damage the relationship between the US and China."
+  },
+  {
+   "question": "Singapore is the first country to charge Megaspeed.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "The BBC says Singapore is the first country to charge Megaspeed in the Nvidia chip scandal."
+  },
+  {
+   "question": "What is a refund?",
+   "options": [
+    "The shop gives you a different size",
+    "The shop closes for the holidays",
+    "The shop gives you your money back"
+   ],
+   "answer": 2,
+   "explanation": "A refund means that the shop gives your money back."
+  },
+  {
+   "question": "What do studies in animals show about GLP-one drugs?",
+   "options": [
+    "They only make animals sleep",
+    "They affect life expectancy, not only weight",
+    "They have no effect at all"
+   ],
+   "answer": 1,
+   "explanation": "The studies show an effect on life expectancy that is independent of weight loss."
+  },
+  {
+   "question": "Gian van Veen won his match against Daryl Gurney.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "Gurney came back from three sets to one down and won four sets to three."
+  }
+ ],
+ "gapFill": [
+  {
+   "before": "A ",
+   "answer": "bill",
+   "after": " is a plan for a new law."
+  },
+  {
+   "before": "Moving goods secretly and illegally is called ",
+   "answer": "smuggling",
+   "after": "."
+  },
+  {
+   "before": "If the shop gives your money back, you get a ",
+   "answer": "refund",
+   "after": "."
+  },
+  {
+   "before": "Because of the severe ",
+   "answer": "disruption",
+   "after": " on the railway, many trains were late."
+  },
+  {
+   "before": "A ",
+   "answer": "landlord",
+   "after": " owns a flat and rents it to someone."
+  },
+  {
+   "before": "Scientists say these drugs may slow the ",
+   "answer": "ageing",
+   "after": " process."
+  },
+  {
+   "before": "Daryl Gurney's win was a stunning ",
+   "answer": "comeback",
+   "after": "."
+  },
+  {
+   "before": "Gian van Veen was the second ",
+   "answer": "seed",
+   "after": " at the darts championship."
+  }
+ ],
+ "wordBank": [
+  "seed",
+  "refund",
+  "landlord",
+  "ageing",
+  "smuggling",
+  "comeback",
+  "bill",
+  "disruption"
+ ]
+}
